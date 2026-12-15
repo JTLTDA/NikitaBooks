@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capítulo 1 — A Criança do Rei · Mangá | NikitaBooks</title>
+<meta name="description" content="Leia online o Capítulo 1 — O Gesto, de A Criança do Rei, mangá de fantasia em preto e branco publicado na NikitaBooks.">
+<style>
+:root{
+  --ink:#111; --paper:#fdfcf8; --bg:#26231f; --accent:#b03a2e;
+  --balfont:"Patrick Hand","Comic Sans MS","Segoe Print","Bradley Hand",cursive;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);background-image:radial-gradient(ellipse at 50% -10%,#3a352d,#232019 60%);color:#eee;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh;-webkit-text-size-adjust:100%}
+header.readerbar{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 16px;background:rgba(20,18,15,.92);backdrop-filter:blur(8px);border-bottom:1px solid #45403a}
+header.readerbar .ttl{font-weight:800;letter-spacing:.02em;font-size:15px}
+header.readerbar .ttl small{display:block;font-weight:500;color:#b8b0a2;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.spacer{flex:1}
+button.ctl{appearance:none;border:1px solid #6b6357;background:#33302a;color:#f2ecdf;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600;cursor:pointer}
+button.ctl:hover{background:#45403a}
+button.ctl.on{background:var(--accent);border-color:#d06a5d;color:#fff}
+#counter{font-variant-numeric:tabular-nums;font-size:13px;color:#cfc7b8;min-width:92px;text-align:center}
+.readhint{max-width:760px;margin:16px auto 4px;padding:0 16px;text-align:center;color:#d8d0c0;font-size:14px;line-height:1.5}
+.readhint b{color:#fff}
+main.book{display:flex;flex-direction:column;align-items:center;gap:28px;padding:22px 12px 8px}
+.page{position:relative;width:min(740px,97vw);aspect-ratio:176/250;background:var(--paper);color:var(--ink);
+  border:3px solid #000;box-shadow:0 18px 50px rgba(0,0,0,.55);padding:14px;display:none;flex-direction:column;gap:10px}
+.page.active{display:flex}
+body.roll .page{display:flex}
+.prow{display:flex;gap:10px;min-height:0}
+.panel{position:relative;border:3px solid #000;overflow:hidden;background:#ddd;min-width:0;margin:0;direction:ltr}
+.panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.cover{align-items:stretch}
+.cover .art{position:relative;flex:1;border:3px solid #000;overflow:hidden;background:#e8e2d4}
+.cover .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 32%;background:#efe9da}
+.cover .cttl{position:absolute;top:16px;left:0;right:0;text-align:center}
+.cover .cttl .kicker{font-size:12px;letter-spacing:.5em;text-transform:uppercase;color:#333}
+.cover .cttl h1{margin:4px 0 0;font-family:Impact,"Arial Black",sans-serif;font-size:clamp(38px,9vw,64px);line-height:.98;letter-spacing:.01em;color:#111;text-transform:uppercase;text-shadow:3px 3px 0 #fff,-1px -1px 0 #fff}
+.cover .cttl .sub{margin-top:6px;font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:#444}
+.cover .cfoot{position:relative;display:flex;justify-content:space-between;align-items:baseline;padding:10px 2px 0;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#222}
+.cover .cfoot .ch{font-weight:800;background:#111;color:#fff;padding:4px 10px;letter-spacing:.22em}
+.vtext{position:absolute;top:70px;right:10px;writing-mode:vertical-rl;font-size:12px;letter-spacing:.55em;color:#333;text-transform:uppercase}
+.pageno{position:absolute;bottom:-26px;right:6px;font-size:12px;color:#9a9284;letter-spacing:.2em}
+/* balloons */
+.bal{position:absolute;z-index:5;max-width:47%;background:#fff;color:#111;border:2.5px solid #111;border-radius:48%/58%;
+  padding:12px 16px;font-family:var(--balfont);font-size:clamp(12px,2.3vw,16.5px);line-height:1.2;text-align:center;direction:ltr;
+  box-shadow:2px 3px 0 rgba(0,0,0,.25)}
+.bal span{display:block}
+.bal::after{content:'';position:absolute;width:16px;height:16px;background:#fff;border-right:2.5px solid #111;border-bottom:2.5px solid #111;transform:rotate(45deg)}
+.tail-bl::after{left:22%;bottom:-10px}
+.tail-br::after{right:22%;bottom:-10px}
+.tail-tl::after{left:22%;top:-10px;transform:rotate(225deg)}
+.tail-tr::after{right:22%;top:-10px;transform:rotate(225deg)}
+.b-tl{top:4%;left:4%} .b-tr{top:4%;right:4%} .b-bl{bottom:6%;left:4%} .b-br{bottom:6%;right:4%}
+.b-tc{top:4%;left:50%;transform:translateX(-50%)}
+/* narration boxes */
+.nar{position:absolute;z-index:6;max-width:64%;background:#fff;color:#111;border:2px solid #111;padding:7px 10px;direction:ltr;text-align:left;
+  font-family:Georgia,"Times New Roman",serif;font-size:clamp(11px,2vw,14px);line-height:1.35;box-shadow:2px 3px 0 rgba(0,0,0,.3)}
+.n-tr{top:3%;right:3%} .n-tl{top:3%;left:3%} .n-bl{bottom:4%;left:3%} .n-br{bottom:4%;right:3%}
+/* SFX */
+.sfx{position:absolute;z-index:7;font-family:Impact,"Arial Black",sans-serif;color:#fff;font-size:clamp(18px,4.4vw,34px);
+  letter-spacing:.04em;-webkit-text-stroke:2px #111;text-shadow:3px 3px 0 #111, -1px -1px 0 #111;pointer-events:none}
+.sfx.rot{transform:rotate(-9deg)}
+.s-bl{bottom:5%;left:5%} .s-br{bottom:5%;right:5%} .s-tl{top:5%;left:5%} .s-tr{top:5%;right:5%}
+body.hide-bal .bal,body.hide-bal .nar{display:none}
+/* document panel */
+.docpanel{background:#efe6cf;display:flex;align-items:center;justify-content:center}
+.doc-inner{position:relative;text-align:center;padding:12px 26px;max-width:560px}
+.doc-inner h4{margin:0 0 8px;font-family:Georgia,serif;font-size:clamp(15px,3vw,21px);letter-spacing:.12em;text-transform:uppercase}
+.doc-inner p{margin:4px 0;font-family:Georgia,serif;font-size:clamp(13px,2.4vw,16.5px);font-style:italic;line-height:1.35}
+.doc-inner .doc-sign{font-size:12px;margin-top:8px}
+.doc-seal{position:absolute;top:-6px;left:8px;width:44px;height:44px;border-radius:50%;background:#8e2f26;color:#fff;
+  display:flex;align-items:center;justify-content:center;font-family:Impact,sans-serif;font-size:19px;transform:rotate(-12deg);border:2px solid #5f1d17}
+nav.footnav{display:flex;align-items:center;justify-content:center;gap:14px;padding:14px 0 34px;background:transparent}
+nav.footnav button{min-width:118px}
+.endmark{text-align:center;color:#cfc7b8;font-size:13px;letter-spacing:.3em;text-transform:uppercase;padding:2px 0 10px;display:none}
+body.roll .endmark{display:block}
+.readhint-mob{display:none}
+@media (max-width:640px){
+  header.readerbar{padding:8px 10px;gap:6px}
+  header.readerbar .ttl{font-size:13px}
+  header.readerbar .ttl small{font-size:9px}
+  #counter{min-width:0;font-size:12px}
+  button.ctl{padding:8px 11px;font-size:12.5px;min-height:40px}
+  .readhint{display:none}
+  .readhint-mob{display:block;text-align:center;color:#b8b0a2;font-size:11.5px;margin:8px 12px 0;letter-spacing:.04em}
+  main.book{padding:10px 8px 78px;gap:16px;touch-action:pan-y}
+  .page{width:100%;border-width:2px;padding:8px;gap:6px}
+  .prow{gap:6px}
+  .panel{border-width:2px}
+  .bal{max-width:60%;font-size:clamp(12px,3.5vw,14.5px);padding:9px 10px}
+  .nar{font-size:clamp(11px,3.1vw,12.5px);padding:6px 8px}
+  .sfx{font-size:clamp(15px,5.2vw,26px)}
+  .cover .cttl .sub{display:none}
+  .cover .cttl h1{font-size:clamp(34px,10.5vw,54px)}
+  .doc-inner{zoom:.8;padding:8px 16px}
+  .doc-inner p{font-size:12.5px;margin:2px 0;line-height:1.28}
+  .doc-inner h4{font-size:14px;margin-bottom:4px}
+  .doc-inner .doc-sign{display:none}
+  .doc-seal{width:34px;height:34px;font-size:15px;top:-4px;left:4px}
+  nav.footnav{position:fixed;left:0;right:0;bottom:0;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(20,18,15,.95);border-top:1px solid #45403a}
+  nav.footnav button{flex:1;max-width:220px;min-height:48px;font-size:15px}
+}
+@media print{
+  body{background:#fff} header.readerbar,nav.footnav,.readhint{display:none!important}
+  main.book{display:block;padding:0}
+  .page{display:flex!important;width:100%;aspect-ratio:auto;height:247mm;box-shadow:none;border-width:2px;page-break-after:always;margin:0 auto}
+  .bal,.nar,.sfx{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .endmark{display:block}
+}
+@page{size:A4;margin:8mm}
+</style>
+<style>a.ctl{text-decoration:none;display:inline-flex;align-items:center;color:#f2ecdf!important}.backlink{border-color:#8a6d4a!important;background:#4a3a26!important}</style>
+</head>
+<body>
+<header class="readerbar">
+  <a class="ctl backlink" href="../../index.html">← NikitaBooks</a>
+  <div class="ttl">A CRIANÇA DO REI<small>Mangá · Capítulo 1 — O Gesto</small></div>
+  <div class="spacer"></div>
+  <div id="counter">Capa / 11</div>
+  <button class="ctl on" id="btnDir" type="button">Sentido: direita → esquerda</button>
+  <button class="ctl on" id="btnBal" type="button">Balões: ligados</button>
+  <button class="ctl" id="btnMode" type="button">Modo: página a página</button>
+</header>
+<p class="readhint">Mangá de verdade: <b>vários quadros por página</b>, balões sobre a arte e ordem de leitura japonesa — <b>da direita para a esquerda, de cima para baixo</b>. Nas setas do teclado: <b>←</b> avança, <b>→</b> volta. Quer ler como quadrinho ocidental? Troque em “Sentido”. No celular, deslize o dedo sobre a página para avançar ou voltar.</p>
+<p class="readhint-mob">leitura: direita → esquerda · deslize ← para avançar</p>
+<main class="book" id="book">
+  <article class="page cover active" data-idx="0">
+    <div class="art">
+      <img src="../../assets/img/cap1/cover_hero.jpg" alt="Irina e Andrei, os protagonistas">
+      <div class="cttl"><div class="kicker">Vólensk · Um reino do norte</div><h1>A Criança<br>do Rei</h1><div class="sub">Uma história em mangá</div></div>
+      <div class="vtext">irmãos sem saber · um segredo de 18 anos</div>
+    </div>
+    <div class="cfoot"><span class="ch">Capítulo 1 — O Gesto</span><span>história em quadrinhos</span></div>
+    <div class="pageno">capa</div>
+  </article>
+<article class="page" data-idx="1">
+    <div class="pageno">1</div>
+    <div class="prow" style="flex:42"><section class="panel" style="flex:1">
+      <img src="../../assets/img/cap1/p1_road.jpg" alt="Andrei a cavalo subindo a estrada das bétulas até o castelo" style="object-position:50% 60%" loading="lazy">
+      <div class="nar n-tr">Vólensk, no norte. A primavera chega tarde.</div><div class="bal b-bl tail-tl"><span>Três semanas de estrada… por um papel.</span></div>
+    </section></div><div class="prow" style="flex:33"><section class="panel" style="flex:42">
+      <img src="../../assets/img/cap1/m1_andrei_face.jpg" alt="Close de Andrei, cansado, de casaco preto" style="object-position:50% 35%" loading="lazy">
+      <div class="bal b-tr tail-bl"><span>Se for só um papel mesmo…</span></div>
+    </section><section class="panel" style="flex:58">
+      <img src="../../assets/img/cap1/m1_hooves.jpg" alt="Cascos e botas na estrada de pedra molhada" style="object-position:50% 55%" loading="lazy">
+      <div class="sfx s-br rot">TAP TAP TAP</div>
+    </section></div><div class="prow" style="flex:25"><section class="panel" style="flex:1">
+      <img src="../../assets/img/cap1/sheet_castle.jpg" alt="Castelo de Vólensk sobre a falésia" style="object-position:50% 45%" loading="lazy">
+      <div class="nar n-bl">O castelo de Vólensk, fim da estrada.</div>
+    </section></div>
+  </article>
+<article class="page" data-idx="2">
+    <div class="pageno">2</div>
+    <div class="prow" style="flex:40"><section class="panel" style="flex:1">
+      <img src="../../assets/img/cap1/p2b_wall.jpg" alt="Irina de pé sozinha na muralha ao amanhecer" style="object-position:72% 45%" loading="lazy">
+      <div class="nar n-tr">A princesa Irina subia à muralha todos os dias antes do sol.</div>
+    </section></div><div class="prow" style="flex:42"><section class="panel" style="flex:44">
+      <img src="../../assets/img/cap1/m2_irina_close.jpg" alt="Close de Irina com trança e diadema fino" style="object-position:50% 32%" loading="lazy">
+      <div class="bal b-tl tail-br"><span>O correio passa pela estrada das bétulas.</span></div><div class="sfx s-bl rot">FIUUU…</div>
+    </section><section class="panel" style="flex:56">
+      <img src="../../assets/img/cap1/m2_road_pov.jpg" alt="Vista da muralha: estrada sinuosa e um cavaleiro distante" style="object-position:50% 55%" loading="lazy">
+      <div class="nar n-bl">Sempre ao amanhecer.</div>
+    </section></div><div class="prow" style="flex:18"><section class="panel" style="flex:1">
+      <img src="../../assets/img/cap1/m2_hand_frost.jpg" alt="Mão de Irina sobre a pedra com geada" style="object-position:50% 50%" loading="lazy">
+      <div class="nar n-tr">Geada na pedra desde as cinco.</div>
+    </section></div>
+  </article>
+<article class="page" data-idx="3">
+    <div class="pageno">3</div>
+    <div class="prow" style="flex:44"><section class="panel" style="flex:1">
+      <img src="../../assets/img/cap1/p3_meet.jpg" alt="Irina e Andrei se veem pela primeira vez no pátio, com o cavalo" style="object-position:50% 50%" loading="lazy">
+      <div class="bal b-tl tail-br"><span>Nome?</span></div><div class="bal b-br tail-tl"><span>Andrei.</span></div>
+    </section></div><div class="prow" style="flex:34"><section class="panel" style="flex:50">
+      <img src="../../assets/img/cap1/m3_irina_react.jpg" alt="Irina surpresa ao reconhecer Andrei" style="object-position:50% 32%" loading="lazy">
+      
+    </section><section class="panel" style="flex:50">
+      <img src="../../assets/img/cap1/m3_andrei_react.jpg" alt="Andrei desarmado ao olhar para Irina" style="object-position:50% 32%" loading="lazy">
+      <div class="bal b-tr tail-bl"><span>…quem é você?</span></div>
+    </section></div><div class="prow" style="flex:22"><section class="panel" style="flex:1">
+      <img src="../../assets/img/cap1/m3_guard.jpg" alt="Guarda detém Andrei com a lança enquanto Irina observa" style="object-position:50% 50%" loading="lazy">
+      <div class="bal b-tr tail-bl"><span>A princesa estava esperando o correio.</span></div>
+    </section></div>
+  </article>
+<article class="page" data-idx="4">
+    <div class="pageno">4</div>
+    <div class="prow" style="flex:46"><section class="panel" style="flex:55">
+      <img src="../../assets/img/cap1/m4_andrei_table.jpg" alt="Andrei abre um livro antigo na mesa da biblioteca" style="object-position:55% 45%" loading="lazy">
+      <div class="bal b-tl tail-br"><span>Você lê como quem procura um nome.</span></div>
+    </section><section class="panel" style="flex:45">
+      <img src="../../assets/img/cap1/m4_irina_door.jpg" alt="Irina parada na porta em contraluz olhando para a biblioteca" style="object-position:50% 45%" loading="lazy">
+      <div class="bal b-tr tail-bl"><span>E você escuta como quem já sabe.</span></div>
+    </section></div><div class="prow" style="flex:54"><section class="panel" style="flex:1">
+      <img src="../../assets/img/cap1/p4_window.jpg" alt="Biblioteca ampla com dois pontos de luz, os dois distantes" style="object-position:50% 50%" loading="lazy">
+      <div class="nar n-tr">A biblioteca ficava na ala onde o sol chegava tarde. Ninguém a visitava — por isso ele já conhecia o caminho.</div>
+    </section></div>
+  </article>
+<article class="page" data-idx="5">
+    <div class="pageno">5</div>
+    <div class="prow" style="flex:40"><section class="panel" style="flex:1">
+      <img src="../../assets/img/cap1/p5_library.jpg" alt="Andrei e Irina se encaram de longe na biblioteca" style="object-position:50% 50%" loading="lazy">
+      <div class="bal b-bl tail-tr"><span>Por que um mensageiro lê arquivos reais?</span></div>
+    </section></div><div class="prow" style="flex:60"><section class="panel" style="flex:50">
+      <img src="../../assets/img/cap1/m5_andrei_close.jpg" alt="Close de Andrei falando, segurando um livro" style="object-position:50% 30%" loading="lazy">
+      <div class="bal b-tr tail-bl"><span>Porque o papel que eu trouxe… tem o meu nome.</span></div>
+    </section><section class="panel" style="flex:50">
+      <img src="../../assets/img/cap1/m5_irina_close.jpg" alt="Close de Irina respondendo com determinação" style="object-position:50% 30%" loading="lazy">
+      <div class="bal b-tl tail-br"><span>Então leia em voz alta.</span></div>
+    </section></div>
+  </article>
+<article class="page" data-idx="6">
+    <div class="pageno">6</div>
+    <div class="prow" style="flex:52"><section class="panel" style="flex:1">
+      <img src="../../assets/img/cap1/p6_hands.jpg" alt="Mãos dos dois sobre um livro antigo, no mesmo gesto" style="object-position:50% 50%" loading="lazy">
+      <div class="nar n-tr">A mão esquerda segurava o pulso direito. Os dois. Sempre, sem perceber.</div>
+    </section></div><div class="prow" style="flex:48"><section class="panel" style="flex:50">
+      <img src="../../assets/img/cap1/m6_andrei_shock.jpg" alt="Andrei em choque ao perceber o gesto igual" style="object-position:50% 30%" loading="lazy">
+      <div class="bal b-tr tail-bl"><span>Desde que me lembro…</span></div>
+    </section><section class="panel" style="flex:50">
+      <img src="../../assets/img/cap1/m6_irina_shock.jpg" alt="Irina em choque ao perceber o gesto igual" style="object-position:50% 30%" loading="lazy">
+      <div class="bal b-tl tail-br"><span>Você também faz isso.</span></div>
+    </section></div>
+  </article>
+<article class="page" data-idx="7">
+    <div class="pageno">7</div>
+    <div class="prow" style="flex:46"><section class="panel" style="flex:1">
+      <img src="../../assets/img/cap1/p7_hall.jpg" alt="Salão do trono: o rei desce com um pergaminho e manda prender Andrei" style="object-position:38% 50%" loading="lazy">
+      <div class="bal b-tr tail-bl"><span>Leia, Ilarion. Leia em voz alta.</span></div><div class="sfx s-bl ">SILÊNCIO…</div>
+    </section></div><div class="prow" style="flex:54"><section class="panel" style="flex:46">
+      <img src="../../assets/img/cap1/m7_king_close.jpg" alt="Close do rei furioso segurando um pergaminho" style="object-position:50% 30%" loading="lazy">
+      <div class="bal b-tl tail-br"><span>Carta 33. Dezoito anos guardada!</span></div>
+    </section><section class="panel" style="flex:54">
+      <img src="../../assets/img/cap1/m7_parchment.jpg" alt="Mãos desenrolando o pergaminho com o selo partido" style="object-position:50% 50%" loading="lazy">
+      
+    </section></div>
+  </article>
+<article class="page" data-idx="8">
+    <div class="pageno">8</div>
+    <div class="prow" style="flex:40"><section class="panel" style="flex:44">
+      <img src="../../assets/img/cap1/m8_ilarion_read.jpg" alt="Frei Ilarion lê o pergaminho de óculos" style="object-position:50% 30%" loading="lazy">
+      <div class="bal b-tr tail-bl"><span>“Os dois nasceram na mesma noite. Gêmeos.”</span></div>
+    </section><section class="panel" style="flex:56">
+      <img src="../../assets/img/cap1/m8_two_react.jpg" alt="Irina e Andrei chocados lado a lado" style="object-position:50% 45%" loading="lazy">
+      
+    </section></div><div class="prow" style="flex:26"><section class="panel docpanel" style="flex:1"><div class="doc-inner">
+  <div class="doc-seal">33</div>
+  <h4>Carta 33 — Arquivo Real</h4>
+  <p>“…na mesma noite nasceram dois filhos da rainha.</p>
+  <p>O primogênito foi entregue em segredo ao mensageiro da fronteira, para que o trono não caísse em guerra civil.</p>
+  <p>A filha ficou no castelo, sob o nome de princesa.</p>
+  <p>Se um dia se encontrarem, que ninguém separe o que o sangue já uniu…”</p>
+  <p class="doc-sign">— selo do arquivista, há 18 anos</p>
+</div></section></div><div class="prow" style="flex:34"><section class="panel" style="flex:1">
+      <img src="../../assets/img/cap1/m8_seize.jpg" alt="Guardas agarram Andrei enquanto Irina assiste" style="object-position:50% 45%" loading="lazy">
+      <div class="nar n-tl">— “Prendam-no!” — ordenou o rei, do alto do estrado.</div><div class="sfx s-bl rot">AGARRA!</div>
+    </section></div>
+  </article>
+<article class="page" data-idx="9">
+    <div class="pageno">9</div>
+    <div class="prow" style="flex:46"><section class="panel" style="flex:1">
+      <img src="../../assets/img/cap1/p8_cell.jpg" alt="Andrei amarrado na cela, metade da barba cortada, Frei Ilarion à porta com lanterna" style="object-position:50% 50%" loading="lazy">
+      <div class="nar n-tl">Torre Norte. Meia-noite.</div>
+    </section></div><div class="prow" style="flex:54"><section class="panel" style="flex:48">
+      <img src="../../assets/img/cap1/m9_ilarion_close.jpg" alt="Close de Frei Ilarion com a lanterna" style="object-position:50% 30%" loading="lazy">
+      <div class="bal b-tr tail-bl"><span>Cortaram sua barba para parecer um estranho.</span></div>
+    </section><section class="panel" style="flex:52">
+      <img src="../../assets/img/cap1/m9_andrei_close.jpg" alt="Andrei exausto na cela, barba cortada pela metade" style="object-position:50% 32%" loading="lazy">
+      <div class="bal b-tl tail-br"><span>E eu sou o quê, frei?</span></div>
+    </section></div>
+  </article>
+<article class="page" data-idx="10">
+    <div class="pageno">10</div>
+    <div class="prow" style="flex:42"><section class="panel" style="flex:58">
+      <img src="../../assets/img/cap1/m10_key.jpg" alt="Mão de Irina girando a chave na fechadura da cela" style="object-position:55% 45%" loading="lazy">
+      <div class="sfx s-bl ">CLIC…</div>
+    </section><section class="panel" style="flex:42">
+      <img src="../../assets/img/cap1/m11_irina_smile.jpg" alt="Irina com um sorriso aliviado ao amanhecer" style="object-position:50% 28%" loading="lazy">
+      <div class="bal b-bl tail-tr"><span>…irmão.</span></div>
+    </section></div><div class="prow" style="flex:30"><section class="panel" style="flex:1">
+      <img src="../../assets/img/cap1/p10_gate.jpg" alt="Os três partindo a cavalo pela ponte ao amanhecer, o rei observa de longe" style="object-position:55% 50%" loading="lazy">
+      <div class="nar n-tl">O portão abriu antes do sol. E o rei não mandou perseguir.</div><div class="sfx s-br rot">CREEEEC…</div>
+    </section></div><div class="prow" style="flex:28"><section class="panel" style="flex:1">
+      <img src="../../assets/img/cap1/p12_share.jpg" alt="Andrei e Frei Ilarion examinando papéis à luz de vela no abrigo" style="object-position:50% 50%" loading="lazy">
+      <div class="bal b-tr tail-bl"><span>No abrigo da estrada, os papéis contam o resto.</span></div>
+    </section></div>
+  </article>
+  <div class="endmark">— Fim do capítulo 1 —</div>
+</main>
+<nav class="footnav">
+  <button class="ctl" id="btnPrev" type="button">← Anterior</button>
+  <button class="ctl" id="btnNext" type="button">Próxima →</button>
+</nav>
+<script>
+const pages=[...document.querySelectorAll('.page')];
+const counter=document.getElementById('counter');
+let idx=0, rtl=true, roll=false;
+function render(){
+  pages.forEach((p,i)=>p.classList.toggle('active', roll || i===idx));
+  counter.textContent = roll ? ('Rolando · '+pages.length+' páginas') : (idx===0 ? 'Capa / '+pages.length : ('Página '+idx+' / '+(pages.length-1)));
+  document.getElementById('btnPrev').disabled = (!roll && idx===0);
+  document.getElementById('btnNext').disabled = (!roll && idx===pages.length-1);
+}
+function go(d){ idx=Math.max(0,Math.min(pages.length-1,idx+d)); render(); window.scrollTo({top:0,behavior:'smooth'}); }
+document.getElementById('btnNext').onclick=()=>go(1);
+document.getElementById('btnPrev').onclick=()=>go(-1);
+window.addEventListener('keydown',e=>{
+  if(e.key==='ArrowLeft'){ go(rtl?1:-1); }
+  if(e.key==='ArrowRight'){ go(rtl?-1:1); }
+});
+const btnDir=document.getElementById('btnDir');
+btnDir.onclick=()=>{
+  rtl=!rtl;
+  document.querySelectorAll('.prow').forEach(r=>r.style.direction=rtl?'rtl':'ltr');
+  btnDir.textContent='Sentido: '+(rtl?'direita → esquerda':'esquerda → direita');
+  btnDir.classList.toggle('on',rtl);
+};
+document.querySelectorAll('.prow').forEach(r=>r.style.direction='rtl');
+const btnBal=document.getElementById('btnBal');
+btnBal.onclick=()=>{
+  const off=document.body.classList.toggle('hide-bal');
+  btnBal.textContent='Balões: '+(off?'desligados':'ligados');
+  btnBal.classList.toggle('on',!off);
+};
+const btnMode=document.getElementById('btnMode');
+btnMode.onclick=()=>{
+  roll=!roll; document.body.classList.toggle('roll',roll);
+  btnMode.textContent='Modo: '+(roll?'rolar tudo':'página a página');
+  btnMode.classList.toggle('on',roll);
+  render(); window.scrollTo({top:0});
+};
+let tx=null, ty=null;
+const bookEl=document.getElementById('book');
+bookEl.addEventListener('touchstart',e=>{tx=e.changedTouches[0].clientX; ty=e.changedTouches[0].clientY;},{passive:true});
+bookEl.addEventListener('touchend',e=>{
+  if(roll||tx===null) return;
+  const dx=e.changedTouches[0].clientX-tx, dy=e.changedTouches[0].clientY-ty;
+  if(Math.abs(dx)>48 && Math.abs(dx)>Math.abs(dy)*1.4){ go(dx<0 ? (rtl?1:-1) : (rtl?-1:1)); }
+  tx=null;
+},{passive:true});
+render();
+</script>
+</body>
+</html>
