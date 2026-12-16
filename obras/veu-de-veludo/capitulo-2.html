@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ato 2 — O Jornalista · Véu de Veludo | NikitaBooks</title>
+<meta name="description" content="Leia online o Ato 2 de Véu de Veludo — O Jornalista: mangá colorido gótico de romance, drama, true crime, suspense e terror. Daniel Duarte chega à Galeria Lumière na manhã seguinte — e vê um rosto por baixo do veludo vermelho.">
+<style>
+:root{
+  --ink:#111; --paper:#fdfcf8; --bg:#26231f; --accent:#b03a2e;
+  --balfont:"Patrick Hand","Comic Sans MS","Segoe Print","Bradley Hand",cursive;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);background-image:radial-gradient(ellipse at 50% -10%,#3a352d,#232019 60%);color:#eee;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh;-webkit-text-size-adjust:100%}
+header.readerbar{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 16px;background:rgba(20,18,15,.92);backdrop-filter:blur(8px);border-bottom:1px solid #45403a}
+header.readerbar .ttl{font-weight:800;letter-spacing:.02em;font-size:15px}
+header.readerbar .ttl small{display:block;font-weight:500;color:#b8b0a2;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.spacer{flex:1}
+button.ctl{appearance:none;border:1px solid #6b6357;background:#33302a;color:#f2ecdf;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600;cursor:pointer}
+button.ctl:hover{background:#45403a}
+button.ctl.on{background:var(--accent);border-color:#d06a5d;color:#fff}
+#counter{font-variant-numeric:tabular-nums;font-size:13px;color:#cfc7b8;min-width:92px;text-align:center}
+.readhint{max-width:760px;margin:16px auto 4px;padding:0 16px;text-align:center;color:#d8d0c0;font-size:14px;line-height:1.5}
+.readhint b{color:#fff}
+main.book{display:flex;flex-direction:column;align-items:center;gap:28px;padding:22px 12px 8px}
+.page{position:relative;width:min(740px,97vw);aspect-ratio:176/250;background:var(--paper);color:var(--ink);
+  border:3px solid #000;box-shadow:0 18px 50px rgba(0,0,0,.55);padding:14px;display:none;flex-direction:column;gap:10px}
+.page.active{display:flex}
+body.roll .page{display:flex}
+.prow{display:flex;gap:10px;min-height:0}
+.panel{position:relative;border:3px solid #000;overflow:hidden;background:#ddd;min-width:0;margin:0;direction:ltr}
+.panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.cover{align-items:stretch}
+.cover .art{position:relative;flex:1;border:3px solid #000;overflow:hidden;background:#e8e2d4}
+.cover .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 32%;background:#efe9da}
+.cover .cttl{position:absolute;top:16px;left:0;right:0;text-align:center}
+.cover .cttl .kicker{font-size:12px;letter-spacing:.5em;text-transform:uppercase;color:#333}
+.cover .cttl h1{margin:4px 0 0;font-family:Impact,"Arial Black",sans-serif;font-size:clamp(38px,9vw,64px);line-height:.98;letter-spacing:.01em;color:#111;text-transform:uppercase;text-shadow:3px 3px 0 #fff,-1px -1px 0 #fff}
+.cover .cttl .sub{margin-top:6px;font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:#444}
+.cover .cfoot{position:relative;display:flex;justify-content:space-between;align-items:baseline;padding:10px 2px 0;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#222}
+.cover .cfoot .ch{font-weight:800;background:#111;color:#fff;padding:4px 10px;letter-spacing:.22em}
+.vtext{position:absolute;top:70px;right:10px;writing-mode:vertical-rl;font-size:12px;letter-spacing:.55em;color:#333;text-transform:uppercase}
+.pageno{position:absolute;bottom:-26px;right:6px;font-size:12px;color:#9a9284;letter-spacing:.2em}
+/* balloons */
+.bal{position:absolute;z-index:5;max-width:47%;background:#fff;color:#111;border:2.5px solid #111;border-radius:48%/58%;
+  padding:12px 16px;font-family:var(--balfont);font-size:clamp(12px,2.3vw,16.5px);line-height:1.2;text-align:center;direction:ltr;
+  box-shadow:2px 3px 0 rgba(0,0,0,.25)}
+.bal span{display:block}
+.bal::after{content:'';position:absolute;width:16px;height:16px;background:#fff;border-right:2.5px solid #111;border-bottom:2.5px solid #111;transform:rotate(45deg)}
+.tail-bl::after{left:22%;bottom:-10px}
+.tail-br::after{right:22%;bottom:-10px}
+.tail-tl::after{left:22%;top:-10px;transform:rotate(225deg)}
+.tail-tr::after{right:22%;top:-10px;transform:rotate(225deg)}
+.b-tl{top:4%;left:4%} .b-tr{top:4%;right:4%} .b-bl{bottom:6%;left:4%} .b-br{bottom:6%;right:4%}
+.b-tc{top:4%;left:50%;transform:translateX(-50%)}
+/* narration boxes */
+.nar{position:absolute;z-index:6;max-width:64%;background:#fff;color:#111;border:2px solid #111;padding:7px 10px;direction:ltr;text-align:left;
+  font-family:Georgia,"Times New Roman",serif;font-size:clamp(11px,2vw,14px);line-height:1.35;box-shadow:2px 3px 0 rgba(0,0,0,.3)}
+.n-tr{top:3%;right:3%} .n-tl{top:3%;left:3%} .n-bl{bottom:4%;left:3%} .n-br{bottom:4%;right:3%}
+/* SFX */
+.sfx{position:absolute;z-index:7;font-family:Impact,"Arial Black",sans-serif;color:#fff;font-size:clamp(18px,4.4vw,34px);
+  letter-spacing:.04em;-webkit-text-stroke:2px #111;text-shadow:3px 3px 0 #111, -1px -1px 0 #111;pointer-events:none}
+.sfx.rot{transform:rotate(-9deg)}
+.s-bl{bottom:5%;left:5%} .s-br{bottom:5%;right:5%} .s-tl{top:5%;left:5%} .s-tr{top:5%;right:5%}
+body.hide-bal .bal,body.hide-bal .nar{display:none}
+/* document panel */
+.docpanel{background:#efe6cf;display:flex;align-items:center;justify-content:center}
+.doc-inner{position:relative;text-align:center;padding:12px 26px;max-width:560px}
+.doc-inner h4{margin:0 0 8px;font-family:Georgia,serif;font-size:clamp(15px,3vw,21px);letter-spacing:.12em;text-transform:uppercase}
+.doc-inner p{margin:4px 0;font-family:Georgia,serif;font-size:clamp(13px,2.4vw,16.5px);font-style:italic;line-height:1.35}
+.doc-inner .doc-sign{font-size:12px;margin-top:8px}
+.doc-seal{position:absolute;top:-6px;left:8px;width:44px;height:44px;border-radius:50%;background:#8e2f26;color:#fff;
+  display:flex;align-items:center;justify-content:center;font-family:Impact,sans-serif;font-size:19px;transform:rotate(-12deg);border:2px solid #5f1d17}
+nav.footnav{display:flex;align-items:center;justify-content:center;gap:14px;padding:14px 0 34px;background:transparent}
+nav.footnav button{min-width:118px}
+.endmark{text-align:center;color:#cfc7b8;font-size:13px;letter-spacing:.3em;text-transform:uppercase;padding:2px 0 10px;display:none}
+body.roll .endmark{display:block}
+.readhint-mob{display:none}
+@media (max-width:640px){
+  header.readerbar{padding:8px 10px;gap:6px}
+  header.readerbar .ttl{font-size:13px}
+  header.readerbar .ttl small{font-size:9px}
+  #counter{min-width:0;font-size:12px}
+  button.ctl{padding:8px 11px;font-size:12.5px;min-height:40px}
+  .readhint{display:none}
+  .readhint-mob{display:block;text-align:center;color:#b8b0a2;font-size:11.5px;margin:8px 12px 0;letter-spacing:.04em}
+  main.book{padding:10px 8px 78px;gap:16px;touch-action:pan-y}
+  .page{width:100%;border-width:2px;padding:8px;gap:6px}
+  .prow{gap:6px}
+  .panel{border-width:2px}
+  .bal{max-width:60%;font-size:clamp(12px,3.5vw,14.5px);padding:9px 10px}
+  .nar{font-size:clamp(11px,3.1vw,12.5px);padding:6px 8px}
+  .sfx{font-size:clamp(15px,5.2vw,26px)}
+  .cover .cttl .sub{display:none}
+  .cover .cttl h1{font-size:clamp(34px,10.5vw,54px)}
+  .doc-inner{zoom:.8;padding:8px 16px}
+  .doc-inner p{font-size:12.5px;margin:2px 0;line-height:1.28}
+  .doc-inner h4{font-size:14px;margin-bottom:4px}
+  .doc-inner .doc-sign{display:none}
+  .doc-seal{width:34px;height:34px;font-size:15px;top:-4px;left:4px}
+  nav.footnav{position:fixed;left:0;right:0;bottom:0;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(20,18,15,.95);border-top:1px solid #45403a}
+  nav.footnav button{flex:1;max-width:220px;min-height:48px;font-size:15px}
+}
+@media print{
+  body{background:#fff} header.readerbar,nav.footnav,.readhint{display:none!important}
+  main.book{display:block;padding:0}
+  .page{display:flex!important;width:100%;aspect-ratio:auto;height:247mm;box-shadow:none;border-width:2px;page-break-after:always;margin:0 auto}
+  .bal,.nar,.sfx{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .endmark{display:block}
+}
+@page{size:A4;margin:8mm}
+</style>
+<style>a.ctl{text-decoration:none;display:inline-flex;align-items:center;color:#f2ecdf!important}.backlink{border-color:#8a6d4a!important;background:#4a3a26!important}</style>
+<style>.n-ml{top:38%;left:3%}.n-mr{top:38%;right:3%}.b-ml{top:34%;left:4%}.b-mr{top:34%;right:4%}.b-top{top:13%;left:4%}.nar{max-width:46%}.bal{max-width:44%}.nar.wide{max-width:84%}.bal{border-radius:20px;overflow-wrap:break-word}.nar{overflow-wrap:break-word}.tail-r::after{right:-10px;top:40%;transform:rotate(-45deg)}.tail-l::after{left:-10px;top:40%;transform:rotate(135deg)}.nar.nw{max-width:30%}.hw{position:absolute;z-index:6;direction:ltr;font-family:"Segoe Script","Brush Script MT","Comic Sans MS",cursive;font-size:clamp(17px,3.2vw,29px);color:#23344e;transform:rotate(-4deg);text-shadow:0 1px 0 rgba(255,255,255,.45);pointer-events:none}.hw-note{top:37%;left:51%}</style>
+</head>
+<body>
+<header class="readerbar">
+  <a class="ctl backlink" href="index.html">← Véu de Veludo</a>
+  <div class="ttl">VÉU DE VELUDO<small>Mangá colorido · Ato 2 — O Jornalista</small></div>
+  <div class="spacer"></div>
+  <div id="counter">Capa / 11</div>
+  <button class="ctl on" id="btnDir" type="button">Sentido: direita → esquerda</button>
+  <button class="ctl on" id="btnBal" type="button">Balões: ligados</button>
+  <button class="ctl" id="btnMode" type="button">Modo: página a página</button>
+</header>
+<p class="readhint">Mangá colorido em clima gótico: <b>quadros sobre a arte</b> e ordem de leitura japonesa — <b>da direita para a esquerda, de cima para baixo</b>. Nas setas do teclado: <b>←</b> avança, <b>→</b> volta. Quer ler no sentido ocidental? Troque em “Sentido”. No celular, deslize o dedo sobre a página para avançar ou voltar.</p>
+<p class="readhint-mob">leitura: direita → esquerda · deslize ← para avançar</p>
+<main class="book" id="book">
+  <article class="page cover active" data-idx="0">
+    <div class="art">
+      <img src="../../assets/img/veu-cap1/a2_cover.jpg" alt="Carregadores inclinando o quadro enorme enquanto o jornalista observa o rosto sob o veludo" style="object-position:50% 45%">
+      <div class="cttl"><div class="kicker" style="color:#f3e5c3;text-shadow:1px 1px 0 #000">São Paulo · chuva e neon</div><h1 style="color:#fff;text-shadow:3px 3px 0 #000,-1px -1px 0 #000">Véu de<br>Veludo</h1><div class="sub" style="color:#e8dcc0;text-shadow:1px 1px 0 #000">Uma história em mangá colorido</div></div>
+      <div class="vtext" style="color:#e8dcc0;text-shadow:1px 1px 0 #000">o rosto sob o veludo · o jornalista</div>
+    </div>
+    <div class="cfoot"><span class="ch">Ato 2 — O Jornalista</span><span>história em quadrinhos</span></div>
+    <div class="pageno">capa</div>
+  </article>
+  <article class="page" data-idx="1">
+    <div class="pageno">1</div>
+    <div class="prow" style="flex:55"><section class="panel" style="flex:1"><img src="../../assets/img/veu-cap1/a2_facade_morning.jpg" alt="Fachada da Galeria Lumière na manhã seguinte, chuva fina, visitantes entrando como se nada tivesse acontecido" style="object-position:50% 45%" loading="lazy"><div class="nar n-tl">A galeria abriu no dia seguinte, como se ninguém tivesse morrido.</div><div class="nar n-br">Talvez ninguém tivesse.</div></section></div><div class="prow" style="flex:45"><section class="panel" style="flex:1"><img src="../../assets/img/veu-cap1/a2_backdoor.jpg" alt="Alley dos fundos antes do sol nascer: duas figuras levam uma maca com corpo coberto para fora" style="object-position:50% 45%" loading="lazy"><div class="nar n-tl">O corpo de Otávio Salles saiu pela porta dos fundos antes do sol nascer.</div><div class="nar n-br">Disseram que foi o coração.</div></section></div>
+  </article>
+  <article class="page" data-idx="2">
+    <div class="pageno">2</div>
+    <div class="prow" style="flex:36"><section class="panel" style="flex:1"><img src="../../assets/img/veu-cap1/a2_city_morning.jpg" alt="Avenida de São Paulo à madrugada chuvosa, transeuntes de costas apressados, ônibus passando" style="object-position:18% 50%" loading="lazy"><div class="nar n-tl">A cidade, que nunca dorme, também nunca pergunta.</div></section></div><div class="prow" style="flex:64"><section class="panel" style="flex:1"><img src="../../assets/img/veu-cap1/a2_daniel_arrive.jpg" alt="Daniel Duarte de paletó de linho amassado e caderninho no bolso atravessando a rua molhada rumo à galeria" style="object-position:50% 30%" loading="lazy"><div class="nar n-tl">Daniel Duarte chegou às dez da manhã. Paletó de linho amassado, caderninho no bolso do peito.</div></section></div>
+  </article>
+  <article class="page" data-idx="3">
+    <div class="pageno">3</div>
+    <div class="prow" style="flex:56"><section class="panel" style="flex:1"><img src="../../assets/img/veu-cap1/a2_daniel_poster.jpg" alt="Daniel de costas vendo em silêncio o retrato enorme da exposição Aurora Póstuma, caderninho aberto na mão" style="object-position:50% 45%" loading="lazy"><div class="nar n-tl">Ele tem trinta e seis anos e é jornalista. Do tipo que passa o dia atrás do que os outros escondem.</div><div class="nar n-bl">Vinha fazer uma matéria sobre a exposição e acabou ficando para fazer matéria sobre o morto.</div></section></div><div class="prow" style="flex:44"><section class="panel" style="flex:1"><img src="../../assets/img/veu-cap1/a2_helena_orders.jpg" alt="Helena no meio do salão de manhã dando ordens curtas a funcionários em silhueta, luvas pretas" style="object-position:50% 40%" loading="lazy"><div class="nar n-tr">A diretora da galeria estava no meio do salão. Luvas de couro preto, voz baixa e ordens curtas.</div><div class="nar n-bl">Não parecia uma mulher que tinha visto um homem cair morto na própria festa.</div></section></div>
+  </article>
+  <article class="page" data-idx="4">
+    <div class="pageno">4</div>
+    <div class="prow" style="flex:55"><section class="panel" style="flex:1"><img src="../../assets/img/veu-cap1/a2_daniel_column.jpg" alt="Daniel encostado na coluna fingindo ler o caderninho enquanto, longe, a diretora o observa" style="object-position:50% 45%" loading="lazy"><div class="nar n-tr">Parecia uma mulher que já tinha visto aquilo antes.</div><div class="nar n-bl">Daniel ficou encostado na coluna, de longe. Do jeito que jornalista fica quando não quer ser notado.</div><div class="nar n-br">Mas a diretora notou. E então ele desviou o olhar.</div></section></div><div class="prow" style="flex:45"><section class="panel" style="flex:1"><img src="../../assets/img/veu-cap1/a2_carry.jpg" alt="Dois homens de macacão inclinando o quadro enorme para passar pela porta, luz do lustre escorrendo pelo verniz" style="object-position:50% 45%" loading="lazy"><div class="nar n-tl">Dois homens de macacão levaram o quadro principal para o fundo do salão. A tela era enorme e pesada.</div></section></div>
+  </article>
+  <article class="page" data-idx="5">
+    <div class="pageno">5</div>
+    <div class="prow" style="flex:58"><section class="panel" style="flex:1"><img src="../../assets/img/veu-cap1/a2_reveal.jpg" alt="Close da tela inclinada: por baixo do veludo vermelho aparece um rosto de mulher pintado primeiro" style="object-position:50% 50%" loading="lazy"><div class="nar n-tl">Quando eles a inclinaram para passar pela porta, a luz do lustre escorreu pelo brilho da tinta, por apenas um instante.</div><div class="nar n-tr">Por baixo do veludo vermelho, por baixo da mulher sentada de costas, havia um rosto.</div></section></div><div class="prow" style="flex:42"><section class="panel" style="flex:1"><img src="../../assets/img/veu-cap1/p6_painting.jpg" alt="A mesma tela já plana de novo: só veludo vermelho e costas" style="object-position:50% 45%" loading="lazy"><div class="nar n-tl">Um rosto de mulher, pintado primeiro, coberto depois. Como se a pintora tivesse se arrependido no meio do caminho.</div><div class="nar n-br">O rosto durou o tempo de uma respiração. Depois, a tela voltou a ser só veludo e costas.</div></section></div>
+  </article>
+  <article class="page" data-idx="6">
+    <div class="pageno">6</div>
+    <div class="prow" style="flex:50"><section class="panel" style="flex:1"><img src="../../assets/img/veu-cap1/a2_reaction.jpg" alt="Daniel e Helena se encarando à distância no salão, o quadro plano ao fundo entre eles" style="object-position:50% 45%" loading="lazy"><div class="nar n-tl">Daniel olhou para a diretora por alguns segundos, como se gostasse de algo ali.</div></section></div><div class="prow" style="flex:50"><section class="panel" style="flex:1"><img src="../../assets/img/veu-cap1/a2_empty_salon.jpg" alt="Salão vazio ao anoitecer: Helena para ao lado de Daniel sentado, perto demais, em silêncio" style="object-position:50% 45%" loading="lazy"><div class="nar n-tl">Mais tarde, quando o salão esvaziou, ela parou ao lado dele. Perto o bastante para deixar no ar um cheiro caro que ele não soube nomear.</div></section></div>
+  </article>
+  <article class="page" data-idx="7">
+    <div class="pageno">7</div>
+    <div class="prow" style="flex:58"><section class="panel" style="flex:1"><img src="../../assets/img/veu-cap1/a2_dialogue1.jpg" alt="Plano médio no salão vazio: Helena à esquerda pergunta, Daniel à direita responde segurando o caderninho" style="object-position:50% 42%" loading="lazy"><div class="nar n-tl">Ela perguntou:</div><div class="nar n-tr">ele respondeu:</div><div class="bal b-bl tail-tl"><span>Jornalista?</span></div><div class="bal b-br tail-tl"><span>Me chamo Duarte.</span></div></section></div><div class="prow" style="flex:42"><section class="panel" style="flex:1"><img src="../../assets/img/veu-cap1/a2_dialogue2.jpg" alt="Helena se afastando pelo salão olhando para trás; Daniel parado a observando ir" style="object-position:50% 45%" loading="lazy"><div class="nar n-tr">disse a diretora. Foi tudo. Ela foi embora antes que ele puxasse qualquer assunto.</div><div class="bal b-br tail-tl"><span>Helena.</span></div></section></div>
+  </article>
+  <article class="page" data-idx="8">
+    <div class="pageno">8</div>
+    <div class="prow" style="flex:100"><section class="panel" style="flex:1"><img src="../../assets/img/veu-cap1/a2_walk_rain.jpg" alt="Daniel andando sozinho debaixo da chuva noturna, de costas, pensando nela" style="object-position:50% 40%" loading="lazy"><div class="nar n-tl">Daniel voltou para casa andando, debaixo da chuva.</div><div class="nar n-br">Não conseguiu pensar em outra coisa; apenas nela. No jeito dela de dizer o próprio nome como quem lê uma placa.</div></section></div>
+  </article>
+  <article class="page" data-idx="9">
+    <div class="pageno">9</div>
+    <div class="prow" style="flex:52"><section class="panel" style="flex:1"><img src="../../assets/img/veu-cap1/a2_desk.jpg" alt="Daniel escrevendo no caderninho à mesa de madrugada, janela de chuva ao amanhecer atrás" style="object-position:50% 45%" loading="lazy"><div class="nar n-tl">Na mesa de madrugada, ele abriu o caderno e escreveu:</div></section></div><div class="prow" style="flex:48"><section class="panel" style="flex:1"><img src="../../assets/img/veu-cap1/a2_notebook.jpg" alt="Página em branco do caderno aberto sob a luminária, caneta pousada ao lado" style="object-position:62% 50%" loading="lazy"><div class="hw hw-note">Otávio bebeu...</div><div class="nar n-tr">Não escreveu: “Otávio morreu”.</div></section></div>
+  </article>
+  <article class="page" data-idx="10">
+    <div class="pageno">10</div>
+    <div class="prow" style="flex:55"><section class="panel" style="flex:1"><img src="../../assets/img/veu-cap1/a2_desk_window.jpg" alt="Daniel sozinho à mesa diante da janela de chuva ao amanhecer, caderno aberto" style="object-position:50% 45%" loading="lazy"><div class="nar n-tl">A diferença entre as duas frases era o começo de tudo.</div><div class="nar n-bl">A polícia não veio. O caso não existiu.</div></section></div><div class="prow" style="flex:45"><section class="panel" style="flex:1"><img src="../../assets/img/veu-cap1/a2_notebook.jpg" alt="O caderno aberto outra vez, agora com a primeira linha escrita" style="object-position:62% 50%" loading="lazy"><div class="hw hw-note">Otávio bebeu...</div><div class="nar n-br">Mas o caderno já tinha a primeira linha.</div></section></div>
+  </article>
+  <div class="endmark">— Fim do Ato 2 —</div>
+</main>
+<nav class="footnav">
+  <button class="ctl" id="btnPrev" type="button">← Anterior</button>
+  <button class="ctl" id="btnNext" type="button">Próxima →</button>
+</nav>
+<script>
+const pages=[...document.querySelectorAll('.page')];
+const counter=document.getElementById('counter');
+let idx=0, rtl=true, roll=false;
+function render(){
+  pages.forEach((p,i)=>p.classList.toggle('active', roll || i===idx));
+  counter.textContent = roll ? ('Rolando · '+pages.length+' páginas') : (idx===0 ? 'Capa / '+pages.length : ('Página '+idx+' / '+(pages.length-1)));
+  document.getElementById('btnPrev').disabled = (!roll && idx===0);
+  document.getElementById('btnNext').disabled = (!roll && idx===pages.length-1);
+}
+function go(d){ idx=Math.max(0,Math.min(pages.length-1,idx+d)); render(); window.scrollTo({top:0,behavior:'smooth'}); }
+document.getElementById('btnNext').onclick=()=>go(1);
+document.getElementById('btnPrev').onclick=()=>go(-1);
+window.addEventListener('keydown',e=>{
+  if(e.key==='ArrowLeft'){ go(rtl?1:-1); }
+  if(e.key==='ArrowRight'){ go(rtl?-1:1); }
+});
+const btnDir=document.getElementById('btnDir');
+btnDir.onclick=()=>{
+  rtl=!rtl;
+  document.querySelectorAll('.prow').forEach(r=>r.style.direction=rtl?'rtl':'ltr');
+  btnDir.textContent='Sentido: '+(rtl?'direita → esquerda':'esquerda → direita');
+  btnDir.classList.toggle('on',rtl);
+};
+document.querySelectorAll('.prow').forEach(r=>r.style.direction='rtl');
+const btnBal=document.getElementById('btnBal');
+btnBal.onclick=()=>{
+  const off=document.body.classList.toggle('hide-bal');
+  btnBal.textContent='Balões: '+(off?'desligados':'ligados');
+  btnBal.classList.toggle('on',!off);
+};
+const btnMode=document.getElementById('btnMode');
+btnMode.onclick=()=>{
+  roll=!roll; document.body.classList.toggle('roll',roll);
+  btnMode.textContent='Modo: '+(roll?'rolar tudo':'página a página');
+  btnMode.classList.toggle('on',roll);
+  render(); window.scrollTo({top:0});
+};
+let tx=null, ty=null;
+const bookEl=document.getElementById('book');
+bookEl.addEventListener('touchstart',e=>{tx=e.changedTouches[0].clientX; ty=e.changedTouches[0].clientY;},{passive:true});
+bookEl.addEventListener('touchend',e=>{
+  if(roll||tx===null) return;
+  const dx=e.changedTouches[0].clientX-tx, dy=e.changedTouches[0].clientY-ty;
+  if(Math.abs(dx)>48 && Math.abs(dx)>Math.abs(dy)*1.4){ go(dx<0 ? (rtl?1:-1) : (rtl?-1:1)); }
+  tx=null;
+},{passive:true});
+render();
+</script>
+</body>
+</html>
