@@ -1,0 +1,619 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="../../assets/favicon.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap">
+<title>Ato 1 — O Primeiro Sino · Coro de Cinzas | NikitaBooks</title>
+<meta name="description" content="Leia online o Ato 1 de Coro de Cinzas: Íris volta a São Cipriano do Vale para procurar a irmã desaparecida e encontra um corpo na capela abandonada. Terror gótico em mangá colorido.">
+<style>
+:root{
+  --ink:#111; --paper:#fdfcf8; --bg:#26231f; --accent:#b03a2e;
+  --balfont:"Patrick Hand","Comic Sans MS","Segoe Print","Bradley Hand",cursive;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);background-image:radial-gradient(ellipse at 50% -10%,#3a352d,#232019 60%);color:#eee;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh;-webkit-text-size-adjust:100%}
+header.readerbar{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 16px;background:rgba(20,18,15,.92);backdrop-filter:blur(8px);border-bottom:1px solid #45403a}
+header.readerbar .ttl{font-weight:800;letter-spacing:.02em;font-size:15px}
+header.readerbar .ttl small{display:block;font-weight:500;color:#b8b0a2;font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+.spacer{flex:1}
+button.ctl{appearance:none;border:1px solid #6b6357;background:#33302a;color:#f2ecdf;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600;cursor:pointer}
+button.ctl:hover{background:#45403a}
+button.ctl.on{background:var(--accent);border-color:#d06a5d;color:#fff}
+#counter{font-variant-numeric:tabular-nums;font-size:13px;color:#cfc7b8;min-width:92px;text-align:center}
+.readhint{max-width:760px;margin:16px auto 4px;padding:0 16px;text-align:center;color:#d8d0c0;font-size:14px;line-height:1.5}
+.readhint b{color:#fff}
+main.book{display:flex;flex-direction:column;align-items:center;gap:28px;padding:22px 12px 8px}
+.page{position:relative;width:min(740px,97vw);aspect-ratio:176/250;background:var(--paper);color:var(--ink);
+  border:3px solid #000;box-shadow:0 18px 50px rgba(0,0,0,.55);padding:14px;display:none;flex-direction:column;gap:10px}
+.page.active{display:flex}
+body.roll .page{display:flex}
+.prow{display:flex;gap:10px;min-height:0}
+.panel{position:relative;border:3px solid #000;overflow:hidden;background:#ddd;min-width:0;margin:0;direction:ltr}
+.panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.cover{align-items:stretch}
+.cover .art{position:relative;flex:1;border:3px solid #000;overflow:hidden;background:#e8e2d4}
+.cover .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 32%;background:#efe9da}
+.cover .cttl{position:absolute;top:16px;left:0;right:0;text-align:center}
+.cover .cttl .kicker{font-size:12px;letter-spacing:.5em;text-transform:uppercase;color:#333}
+.cover .cttl h1{margin:4px 0 0;font-family:Impact,"Arial Black",sans-serif;font-size:clamp(38px,9vw,64px);line-height:.98;letter-spacing:.01em;color:#111;text-transform:uppercase;text-shadow:3px 3px 0 #fff,-1px -1px 0 #fff}
+.cover .cttl .sub{margin-top:6px;font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:#444}
+.cover .cfoot{position:relative;display:flex;justify-content:space-between;align-items:baseline;padding:10px 2px 0;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#222}
+.cover .cfoot .ch{font-weight:800;background:#111;color:#fff;padding:4px 10px;letter-spacing:.22em}
+.vtext{position:absolute;top:70px;right:10px;writing-mode:vertical-rl;font-size:12px;letter-spacing:.55em;color:#333;text-transform:uppercase}
+.pageno{position:absolute;bottom:-26px;right:6px;font-size:12px;color:#9a9284;letter-spacing:.2em}
+/* balloons */
+.bal{position:absolute;z-index:5;max-width:47%;background:#fff;color:#111;border:2.5px solid #111;border-radius:48%/58%;
+  padding:12px 16px;font-family:var(--balfont);font-size:clamp(12px,2.3vw,16.5px);line-height:1.2;text-align:center;direction:ltr;
+  box-shadow:2px 3px 0 rgba(0,0,0,.25)}
+.bal span{display:block}
+.bal::after{content:'';position:absolute;width:16px;height:16px;background:#fff;border-right:2.5px solid #111;border-bottom:2.5px solid #111;transform:rotate(45deg)}
+.tail-bl::after{left:22%;bottom:-10px}
+.tail-br::after{right:22%;bottom:-10px}
+.tail-tl::after{left:22%;top:-10px;transform:rotate(225deg)}
+.tail-tr::after{right:22%;top:-10px;transform:rotate(225deg)}
+.b-tl{top:4%;left:4%} .b-tr{top:4%;right:4%} .b-bl{bottom:6%;left:4%} .b-br{bottom:6%;right:4%}
+.b-tc{top:4%;left:50%;transform:translateX(-50%)}
+/* narration boxes */
+.nar{position:absolute;z-index:6;max-width:64%;background:#fff;color:#111;border:2px solid #111;padding:7px 10px;direction:ltr;text-align:left;
+  font-family:Georgia,"Times New Roman",serif;font-size:clamp(11px,2vw,14px);line-height:1.35;box-shadow:2px 3px 0 rgba(0,0,0,.3)}
+.n-tr{top:3%;right:3%} .n-tl{top:3%;left:3%} .n-bl{bottom:4%;left:3%} .n-br{bottom:4%;right:3%}
+/* SFX */
+.sfx{position:absolute;z-index:7;font-family:Impact,"Arial Black",sans-serif;color:#fff;font-size:clamp(18px,4.4vw,34px);
+  letter-spacing:.04em;-webkit-text-stroke:2px #111;text-shadow:3px 3px 0 #111, -1px -1px 0 #111;pointer-events:none}
+.sfx.rot{transform:rotate(-9deg)}
+.s-bl{bottom:5%;left:5%} .s-br{bottom:5%;right:5%} .s-tl{top:5%;left:5%} .s-tr{top:5%;right:5%}
+body.hide-bal .bal,body.hide-bal .nar{display:none}
+/* document panel */
+.docpanel{background:#efe6cf;display:flex;align-items:center;justify-content:center}
+.doc-inner{position:relative;text-align:center;padding:12px 26px;max-width:560px}
+.doc-inner h4{margin:0 0 8px;font-family:Georgia,serif;font-size:clamp(15px,3vw,21px);letter-spacing:.12em;text-transform:uppercase}
+.doc-inner p{margin:4px 0;font-family:Georgia,serif;font-size:clamp(13px,2.4vw,16.5px);font-style:italic;line-height:1.35}
+.doc-inner .doc-sign{font-size:12px;margin-top:8px}
+.doc-seal{position:absolute;top:-6px;left:8px;width:44px;height:44px;border-radius:50%;background:#8e2f26;color:#fff;
+  display:flex;align-items:center;justify-content:center;font-family:Impact,sans-serif;font-size:19px;transform:rotate(-12deg);border:2px solid #5f1d17}
+nav.footnav{display:flex;align-items:center;justify-content:center;gap:14px;padding:14px 0 34px;background:transparent}
+nav.footnav button{min-width:118px}
+.endmark{text-align:center;color:#cfc7b8;font-size:13px;letter-spacing:.3em;text-transform:uppercase;padding:2px 0 10px;display:none}
+body.roll .endmark{display:block}
+.readhint-mob{display:none}
+@media (max-width:640px){
+  header.readerbar{padding:8px 10px;gap:6px}
+  header.readerbar .ttl{font-size:13px}
+  header.readerbar .ttl small{font-size:9px}
+  #counter{min-width:0;font-size:12px}
+  button.ctl{padding:8px 11px;font-size:12.5px;min-height:40px}
+  .readhint{display:none}
+  .readhint-mob{display:block;text-align:center;color:#b8b0a2;font-size:11.5px;margin:8px 12px 0;letter-spacing:.04em}
+  main.book{padding:10px 8px 78px;gap:16px;touch-action:pan-y}
+  .page{width:100%;border-width:2px;padding:8px;gap:6px}
+  .prow{gap:6px}
+  .panel{border-width:2px}
+  .bal{max-width:60%;font-size:clamp(12px,3.5vw,14.5px);padding:9px 10px}
+  .nar{font-size:clamp(11px,3.1vw,12.5px);padding:6px 8px}
+  .sfx{font-size:clamp(15px,5.2vw,26px)}
+  .cover .cttl .sub{display:none}
+  .cover .cttl h1{font-size:clamp(34px,10.5vw,54px)}
+  .doc-inner{zoom:.8;padding:8px 16px}
+  .doc-inner p{font-size:12.5px;margin:2px 0;line-height:1.28}
+  .doc-inner h4{font-size:14px;margin-bottom:4px}
+  .doc-inner .doc-sign{display:none}
+  .doc-seal{width:34px;height:34px;font-size:15px;top:-4px;left:4px}
+  nav.footnav{position:fixed;z-index:70;left:0;right:0;bottom:0;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(20,18,15,.95);border-top:1px solid #45403a}
+  nav.footnav button{flex:1;max-width:220px;min-height:48px;font-size:15px}
+}
+@media print{
+  body{background:#fff} header.readerbar,nav.footnav,.readhint{display:none!important}
+  main.book{display:block;padding:0}
+  .page{display:flex!important;width:100%;aspect-ratio:auto;height:247mm;box-shadow:none;border-width:2px;page-break-after:always;margin:0 auto}
+  .bal,.nar,.sfx{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .endmark{display:block}
+}
+@page{size:A4;margin:8mm}
+</style>
+<style>a.ctl{text-decoration:none;display:inline-flex;align-items:center;color:#f2ecdf!important}.backlink{border-color:#8a6d4a!important;background:#4a3a26!important}</style>
+<style>.n-ml{top:38%;left:3%}.n-mr{top:38%;right:3%}.b-ml{top:34%;left:4%}.b-mr{top:34%;right:4%}.b-top{top:13%;left:4%}.nar{max-width:46%}.bal{max-width:44%}.nar.wide{max-width:84%}.bal{border-radius:20px;overflow-wrap:break-word}.nar{overflow-wrap:break-word}.tail-r::after{right:-10px;top:40%;transform:rotate(-45deg)}.tail-l::after{left:-10px;top:40%;transform:rotate(135deg)}.nar.nw{max-width:30%}
+.chapnav{display:flex;gap:10px;justify-content:center;align-items:stretch;flex-wrap:wrap;padding:0 12px 28px;max-width:760px;margin:0 auto}
+.chapnav a{flex:1 1 220px;max-width:360px;text-decoration:none;color:#f2ecdf;background:linear-gradient(180deg,#3a342c,#2a2621);border:1px solid #6b6357;border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:4px;transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease}
+.chapnav a:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.35);border-color:#c9a47a}
+.chapnav .label{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#b8b0a2}
+.chapnav .title{font-size:15px;font-weight:700;color:#fff;line-height:1.25}
+.chapnav .hint{font-size:12px;color:#d6cfc2}
+.chapnav a.primary{background:linear-gradient(180deg,#7a2e25,#5a211b);border-color:#d06a5d}
+.chapnav a.primary:hover{border-color:#f08a7e}
+@media (max-width:640px){.chapnav{padding:6px 10px calc(86px + env(safe-area-inset-bottom));}}
+
+.readprogress{position:fixed;top:0;left:0;right:0;height:3px;z-index:60;background:rgba(255,255,255,.06)}
+.readprogress span{display:block;height:100%;width:0;background:linear-gradient(90deg,#e3ae58,#d44a3a);box-shadow:0 0 10px rgba(227,174,88,.6);transition:width .2s ease}
+/* mobile: paginas em tiras verticais, painel inteiro sem corte */
+@media (max-width:640px){
+  .page:not(.cover){aspect-ratio:auto;height:auto;padding:10px;gap:10px}
+  .page:not(.cover) .prow{flex:none!important;flex-direction:column;gap:10px;height:auto}
+  .page:not(.cover) .panel{flex:none!important;width:100%}
+  .page:not(.cover) .panel img{position:static;inset:auto;width:100%;height:auto;object-fit:initial;display:block}
+  .page:not(.cover) .nar{max-width:44%;font-size:12px;line-height:1.3;padding:6px 8px}
+  .page:not(.cover) .bal{max-width:44%;font-size:13px;padding:8px 11px}
+  .page:not(.cover) .nar.wide{max-width:76%}
+  .page:not(.cover) .nar.nw{max-width:40%}
+  .page:not(.cover) .pageno{bottom:-20px}
+        }
+</style>
+<style id="who-style">
+/* ===== Etiqueta azul de apresentacao (quem e) ===== */
+.who{position:absolute;z-index:8;display:block;max-width:46%;padding:9px 14px 10px 18px;
+  background:linear-gradient(135deg,#08285c 0%,#0e52a8 52%,#2b8fe6 100%);color:#fff;border:1.5px solid #9bd6ff;border-radius:12px;
+  box-shadow:0 8px 22px rgba(2,20,56,.65),inset 0 1px 0 rgba(255,255,255,.3),inset 0 0 0 1px rgba(255,255,255,.07);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:left;direction:ltr;line-height:1.2;letter-spacing:0}
+.who::before{content:'';position:absolute;left:7px;top:9px;bottom:9px;width:3px;border-radius:2px;background:#a9ddff;box-shadow:0 0 8px rgba(169,221,255,.85)}
+.who b{display:block;font-weight:900;font-size:clamp(11px,1.85vw,15px);letter-spacing:.09em;line-height:1.16;text-shadow:0 1px 2px rgba(0,0,0,.4)}
+.who i{display:block;margin-top:2px;font-style:normal;font-size:clamp(9.5px,1.5vw,12.5px);color:#d9eeff;font-weight:500;letter-spacing:.01em}
+.who::after{content:'';position:absolute;left:24px;bottom:-7px;width:12px;height:12px;background:#1259ad;border-right:1.5px solid #9bd6ff;border-bottom:1.5px solid #9bd6ff;transform:rotate(45deg)}
+.who.up::after{bottom:auto;top:-7px;transform:rotate(225deg);background:#0b3d80}
+.who.r::after{left:auto;right:24px}
+.who.side-r::after{left:auto;right:-7px;top:34%;bottom:auto;transform:rotate(-45deg);background:#1259ad}
+.who.side-l::after{left:-7px;right:auto;top:34%;bottom:auto;transform:rotate(135deg);background:#0b3d80}
+body.hide-bal .who{display:none}
+.no-tail::after{display:none!important}
+.tail-up::after{left:50%;margin-left:-8px;top:-10px;bottom:auto;transform:rotate(225deg)}
+.tail-tl::after{left:22%;top:-10px;bottom:auto;transform:rotate(225deg)}
+.tail-tr::after{right:22%;top:-10px;bottom:auto;transform:rotate(225deg)}
+.n-tc{top:3%;left:50%;right:auto;transform:translateX(-50%)}
+
+@media (max-width:640px){
+  .who{padding:6px 9px 7px 13px;border-radius:9px;border-width:1.2px;max-width:56%}
+  .who::before{left:5px;top:6px;bottom:6px;width:2px}
+  .who b{font-size:11px;letter-spacing:.07em}
+  .who i{font-size:9.5px;margin-top:1px}
+  .who::after{width:9px;height:9px}
+  .who.r::after{right:16px}
+  .who.side-r::after{right:-6px;top:34%}
+      }
+</style>
+<style id="reader-ux">
+/* ===== Reader UX: transicao de pagina, toolbar e estados ===== */
+@keyframes nb-page-in{from{opacity:0;transform:translateY(12px) scale(.992)}to{opacity:1;transform:none}}
+.page.active{animation:nb-page-in .3s cubic-bezier(.2,.7,.2,1)}
+body.roll .page{animation:none}
+button.ctl{transition:background .18s ease,border-color .18s ease,color .18s ease,transform .1s ease,box-shadow .18s ease}
+button.ctl:not(:disabled):hover{background:#45403a;border-color:#8a8072}
+button.ctl:not(:disabled):active{transform:scale(.97)}
+button.ctl.on{box-shadow:0 4px 14px rgba(176,58,46,.35)}
+button.ctl.on:hover{background:#c04535;border-color:#e08070}
+button.ctl:disabled{opacity:.38;cursor:not-allowed}
+button.ctl:focus-visible,a.ctl:focus-visible{outline:2px solid #f0b27a;outline-offset:2px}
+header.readerbar{box-shadow:0 8px 26px rgba(0,0,0,.32)}
+a.backlink{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+a.backlink:hover{filter:brightness(1.2)}
+a.nextchap{display:inline-flex;flex-direction:column;align-items:flex-start;gap:1px;text-decoration:none;line-height:1.15;border-color:#8a6d4a!important;background:#4a3a26!important}
+a.nextchap .label{font-size:12.5px;font-weight:700}
+a.nextchap .title{font-size:10.5px;font-weight:500;color:#e8dcc0}
+a.nextchap:hover{filter:brightness(1.2)}
+body.roll .readhint{display:none}
+@media (max-width:640px){
+  header.readerbar{gap:6px 7px;padding:8px 9px 9px;align-items:stretch}
+  header.readerbar a.backlink{font-size:11.5px;padding:6px 10px;min-height:32px}
+  header.readerbar .ttl{flex:1 1 0;min-width:0;font-size:12.5px;line-height:1.15;align-self:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  header.readerbar .ttl small{font-size:8.5px;letter-spacing:.1em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  header.readerbar .spacer{display:none}
+  header.readerbar a.nextchap{order:3;flex:1 1 100%;min-height:36px;padding:5px 10px;flex-direction:row;align-items:center;gap:8px;font-size:11.5px}
+  header.readerbar a.nextchap .title{display:none}
+  header.readerbar #counter{font-size:11.5px;align-self:center;min-width:0;color:#e2d9c8;white-space:nowrap}
+  header.readerbar button.ctl{order:4;flex:1 1 30%;min-width:0;min-height:36px;padding:5px 5px;font-size:11px;line-height:1.15;display:inline-flex;align-items:center;justify-content:center;text-align:center;white-space:normal}
+}
+@media (prefers-reduced-motion:reduce){
+  .page.active{animation:none}
+  button.ctl{transition:none}
+}
+</style>
+<style id="nav-refresh">
+/* ===== Marca NikitaBooks + navegacao de capitulos refinada (topo e rodape) ===== */
+header.readerbar{gap:10px 12px;padding:10px 16px;align-items:center}
+header.readerbar a.brandback{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:#f7f2ea;font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:900;font-size:19px;letter-spacing:-.01em;line-height:1;padding:4px 14px 4px 4px;border-radius:999px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.10);transition:transform .2s ease,background .2s ease,border-color .2s ease,box-shadow .2s ease;flex:0 0 auto}
+header.readerbar a.brandback:hover{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.22);transform:translateY(-1px);box-shadow:0 8px 22px rgba(0,0,0,.35)}
+header.readerbar a.brandback .mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(145deg,#ff6a4d 0%,#d32c22 55%,#7c1410 100%);color:#fff;display:flex;align-items:center;justify-content:center;font-family:"Playfair Display",Georgia,"Times New Roman",serif;font-size:22px;font-weight:800;border:1px solid rgba(255,255,255,.28);box-shadow:0 8px 22px rgba(226,73,59,.45),inset 0 1px 0 rgba(255,255,255,.35);transform:rotate(-3deg);flex:0 0 auto}
+header.readerbar a.brandback .bname{display:flex;flex-direction:column;gap:3px}
+header.readerbar a.brandback .bname b{font-weight:900;font-size:18px;letter-spacing:-.01em;color:#f7f2ea;line-height:1;white-space:nowrap}
+header.readerbar a.brandback .bname small{font-weight:700;font-size:8px;letter-spacing:.22em;text-transform:uppercase;color:#b8b0a2;line-height:1;white-space:nowrap}
+header.readerbar a.ttl{text-decoration:none;color:#eee;min-width:0;transition:color .2s ease;display:block}
+header.readerbar a.ttl:hover{color:#fff}
+header.readerbar a.ttl:hover small{color:#d9cdbb}
+header.readerbar .chapswitch{display:inline-flex;align-items:center;gap:8px;flex:0 0 auto}
+header.readerbar .chapswitch a,header.readerbar .chapswitch .chapoff{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:36px;padding:8px 16px;border-radius:999px;border:1px solid #6b6357;background:rgba(51,48,42,.85);color:#f2ecdf;text-decoration:none;font-size:13px;font-weight:700;letter-spacing:.01em;line-height:1.1;white-space:nowrap;transition:transform .18s ease,background .18s ease,border-color .18s ease,box-shadow .18s ease,filter .18s ease}
+header.readerbar .chapswitch a:hover{background:#45403a;border-color:#8a8072;transform:translateY(-1px)}
+header.readerbar .chapswitch a.next{background:linear-gradient(135deg,#ff6248 0%,#d33024 55%,#a81f18 100%);border-color:rgba(255,255,255,.28);color:#fff;box-shadow:0 8px 20px rgba(226,73,59,.34),inset 0 1px 0 rgba(255,255,255,.24)}
+header.readerbar .chapswitch a.next:hover{filter:brightness(1.07);border-color:rgba(255,255,255,.42);box-shadow:0 10px 24px rgba(226,73,59,.45),inset 0 1px 0 rgba(255,255,255,.28)}
+header.readerbar .chapswitch .chapoff{opacity:.42;cursor:not-allowed}
+header.readerbar .tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap;flex:1 1 100%;padding-top:9px;margin-top:0;border-top:1px solid rgba(255,255,255,.08)}
+header.readerbar .tools #counter{margin-right:auto;min-width:0;text-align:left;color:#cfc7b8;font-size:13px;font-variant-numeric:tabular-nums}
+header.readerbar .tools button.ctl{min-height:34px}
+.chapnav{display:flex;gap:12px;justify-content:center;align-items:stretch;flex-wrap:wrap;padding:2px 12px 28px;max-width:780px;margin:0 auto}
+.chapnav a{flex:1 1 240px;max-width:370px;position:relative;overflow:hidden;text-decoration:none;color:#f2ecdf;background:linear-gradient(180deg,rgba(58,52,44,.95),rgba(42,38,33,.95));border:1px solid #6b6357;border-radius:20px;padding:15px 18px;display:flex;flex-direction:column;gap:4px;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease,background .2s ease}
+.chapnav a:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(0,0,0,.4);border-color:#c9a47a}
+.chapnav .label{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:#b8b0a2;font-weight:700}
+.chapnav .title{font-size:15px;font-weight:800;color:#fff;line-height:1.25}
+.chapnav .hint{font-size:12px;color:#d6cfc2}
+.chapnav a.primary{background:linear-gradient(135deg,#d94a3a 0%,#a8281f 100%);border-color:#e58374;box-shadow:0 10px 26px rgba(170,40,31,.35),inset 0 1px 0 rgba(255,255,255,.2)}
+.chapnav a.primary .label{color:#ffe1d8}
+.chapnav a.primary .hint{color:#ffe9e3}
+.chapnav a.primary:hover{border-color:#ffb1a4;box-shadow:0 14px 32px rgba(170,40,31,.5)}
+.chapnav a.soon{opacity:.62;border-style:dashed}
+.chapnav a.soon:hover{transform:none;box-shadow:none;border-color:#6b6357}
+@media (max-width:900px){
+  header.readerbar a.brandback{font-size:16px;gap:8px;padding:3px 11px 3px 3px}
+  header.readerbar a.brandback .mark{width:33px;height:33px;font-size:19px;border-radius:10px}
+  header.readerbar a.brandback .bname b{font-size:16px}
+  header.readerbar a.brandback .bname small{font-size:7.5px;letter-spacing:.18em}
+  header.readerbar a.ttl{font-size:13.5px}
+  header.readerbar a.ttl small{font-size:9.5px}
+  header.readerbar .chapswitch a,header.readerbar .chapswitch .chapoff{padding:7px 12px;font-size:12px}
+}
+@media (max-width:820px){
+  header.readerbar .chapswitch{flex:1 1 100%}
+}
+@media (max-width:640px){
+  header.readerbar{gap:6px 8px;padding:7px 10px 8px;align-items:center}
+  header.readerbar a.brandback{font-size:15px;gap:7px;padding:3px 10px 3px 3px}
+  header.readerbar a.brandback .mark{width:30px;height:30px;font-size:17px;border-radius:9px}
+  header.readerbar a.brandback .bname{gap:0}
+  header.readerbar a.brandback .bname b{font-size:15px}
+  header.readerbar a.brandback .bname small{display:none}
+  header.readerbar a.ttl{flex:1 1 0;min-width:0;font-size:12.5px;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;align-self:center}
+  header.readerbar a.ttl small{display:block;font-size:8.5px;letter-spacing:.08em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  header.readerbar .spacer{display:none}
+  header.readerbar .chapswitch{order:5;flex:1 1 100%;gap:6px}
+  header.readerbar .chapswitch a,header.readerbar .chapswitch .chapoff{flex:1 1 0;min-width:0;min-height:34px;padding:6px 8px;font-size:11.5px;white-space:nowrap}
+  header.readerbar .tools{order:6;flex:1 1 100%;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;padding-top:7px;margin-top:0}
+  header.readerbar .tools #counter{grid-column:1 / -1;justify-self:start;min-width:0;font-size:11.5px;color:#e2d9c8;white-space:nowrap;margin:0;text-align:left}
+  header.readerbar .tools button.ctl{grid-column:span 2;min-width:0;min-height:34px;padding:5px 5px;font-size:11px;line-height:1.15;display:inline-flex;align-items:center;justify-content:center;text-align:center;white-space:normal}
+  header.readerbar .tools #btnDir,header.readerbar .tools #btnBal{grid-column:span 3}
+  .chapnav{padding:6px 10px calc(86px + env(safe-area-inset-bottom));gap:10px}
+  .chapnav a{flex:1 1 100%;max-width:none;border-radius:18px;padding:14px 16px}
+}
+</style>
+<style id="baloes-refino">
+/* ===== Balões: posição individual (desktop) + ponta na boca ===== */
+/* ==== Refino dos balões: ponta mirando a boca + telefone ==== */
+.bal{overflow:visible!important;}
+.bal[data-tail="mouth"]::after{content:''!important;position:absolute!important;left:var(--tx,50%)!important;top:var(--ty,100%)!important;right:auto!important;bottom:auto!important;margin:0!important;width:var(--ts,18px)!important;height:var(--ts,18px)!important;background:#fff!important;border:0!important;border-right:2.5px solid #111!important;border-bottom:2.5px solid #111!important;box-shadow:none!important;transform:translate(-50%,-50%) rotate(var(--ta,45deg))!important;transform-origin:center center!important;display:block!important;}
+.bal.phone{background:#f2f8ff!important;border-color:#143a63!important;box-shadow:2px 3px 0 rgba(10,40,80,.35),0 0 0 2px rgba(210,232,255,.65)!important;}
+.bal.phone::before{content:'\260E';display:block;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;font-size:.85em;line-height:1;margin-bottom:3px;color:#1c5fa8;letter-spacing:0;}
+@media(max-width:640px){.bal[data-tail="mouth"]{--ts:15px!important;}}
+
+/* ==== Correções de caixas sobre rostos / sobreposições (desktop + mobile) ==== */
+/* cap1 p9 painel2: narração desce para não cobrir o rosto de Helena */
+body /* cap1 p6 painel2: narração desloca para a base do quadro, longe do rosto no canto superior */
+body @media(min-width:641px){
+  /* cap1 desktop p6 painel2: narração vai para o topo esquerdo (há um rosto no canto superior direito do quadro) */
+  body }
+@media(max-width:640px){
+  /* cap1 mobile p12 painel2: narração fica no topo centro, longe dos rostos dos convidados nas laterais */
+  body   /* cap1 mobile p8 painel0: etiqueta do Fausto mais larga e mais baixa, sem tocar o rosto */
+  body   /* cap2 mobile p3 painel0: as duas narrações ficam lado a lado no rodapé, longe do rosto do pôster e do Daniel */
+  body   body   /* cap2 mobile p3 painel1: narração superior desce para o rodapé direito, sem cobrir rosto nem a outra narração */
+  body   /* cap2 mobile p9 painel0: narração sai de cima do rosto do Daniel */
+  body   /* cap3 mobile p13 painel1 (Rafa): etiqueta azul e narração sem sobreposição, na cintura e no rodapé */
+  body   body   body   body   body   body   /* cap3 mobile: narrações que encostavam no topo do rosto em painéis do terraço (arte nova) */
+  body   body   body   body }
+
+/* posições desktop */
+body body @media(max-width:640px){
+/* posições mobile */
+  body   body }
+</style>
+</head>
+<body>
+<div class="readprogress" id="readprogress"><span></span></div>
+<header class="readerbar">
+  <a class="brandback" href="../../index.html" title="Voltar ao início — NikitaBooks" aria-label="Voltar ao início — NikitaBooks"><span class="mark">N</span><span class="bname"><b>NikitaBooks</b><small>← voltar ao início</small></span></a>
+  <a class="ttl" href="index.html" title="Voltar à página da obra">CORO DE CINZAS<small>Mangá colorido · Ato 1 — O Primeiro Sino</small></a>
+  <div class="spacer"></div>
+  <nav class="chapswitch" aria-label="Navegação de capítulos">
+    <span class="chapoff" aria-disabled="true" title="Este é o primeiro capítulo">← Capítulo anterior</span>
+    <span class="chapoff" aria-disabled="true" title="Próximo ato em produção">Próximo capítulo →</span>
+  </nav>
+  <div class="tools">
+    <div id="counter">Capa / 8</div>
+    <button class="ctl on" id="btnDir" type="button">Sentido: direita → esquerda</button>
+    <button class="ctl on" id="btnBal" type="button">Balões: ligados</button>
+    <button class="ctl" id="btnMode" type="button">Modo: página a página</button>
+    <button class="ctl" id="btnTop" type="button" title="Ir ao topo">↑ Topo</button>
+    <button class="ctl" id="btnBottom" type="button" title="Ir ao fim">↓ Fim</button>
+  </div>
+</header>
+<p class="readhint">Terror gótico em mangá colorido: <b>quadros sobre a arte</b> e ordem de leitura japonesa — <b>da direita para a esquerda, de cima para baixo</b>. Nas setas do teclado: <b>←</b> avança, <b>→</b> volta. No celular, deslize o dedo sobre a página para avançar ou voltar.</p>
+<p class="readhint-mob">leitura: direita → esquerda · deslize ← para avançar</p>
+<main class="book" id="book">
+  <article class="page cover active" data-idx="0">
+    <div class="art">
+      <img src="../../assets/img/coro-cap1/capa.jpg" alt="Corredor escuro do instituto abandonado, com uma figura alta esperando no fundo">
+      <div class="cttl"><div class="kicker" style="color:#d9eeff;text-shadow:1px 1px 0 #000">São Cipriano do Vale</div><h1 style="color:#fff;text-shadow:3px 3px 0 #000,-1px -1px 0 #000">Coro de<br>Cinzas</h1><div class="sub" style="color:#e8dcc0;text-shadow:1px 1px 0 #000">Terror gótico em mangá colorido</div></div>
+      <div class="vtext" style="color:#e8dcc0;text-shadow:1px 1px 0 #000">o sino tocou sozinho</div>
+    </div>
+    <div class="cfoot"><span class="ch">Ato 1 — O Primeiro Sino</span><span>história em quadrinhos</span></div>
+    <div class="pageno">capa</div>
+  </article>
+  <article class="page" data-idx="1">
+    <div class="pageno">1</div>
+    <div class="prow" style="flex:50"><section class="panel" data-pk="1-0" style="flex:1"><img src="../../assets/img/coro-cap1/p01.jpg" alt="Íris sobe a rua de pedra da cidadezinha, olhando a igreja no topo" loading="lazy"><div class="who" style="top:4%;left:4%;max-width:52%"><b>ÍRIS VALENTE</b><i>ilustradora forense</i></div><div class="nar n-br">São Cipriano do Vale. A cidade que a represa engoliu uma vez.</div><div class="nar n-bl">Íris voltou para encontrar a irmã.</div></section></div>
+    <div class="prow" style="flex:50"><section class="panel" data-pk="1-1" style="flex:1"><img src="../../assets/img/coro-cap1/p02.jpg" alt="Na capela abandonada, um corpo coberto por um pano no corredor central" loading="lazy"><div class="who" style="top:4%;left:4%;max-width:52%"><b>TOMÁS BRAGA</b><i>socorrista</i></div><div class="nar n-br">Na capela do Instituto Santa Úrsula, um corpo esperava debaixo do pano.</div><div class="bal b-bl tail-tr"><span>Não toca ainda, Íris.</span></div></section></div>
+  </article>
+  <article class="page" data-idx="2">
+    <div class="pageno">2</div>
+    <div class="prow" style="flex:50"><section class="panel" data-pk="2-0" style="flex:1"><img src="../../assets/img/coro-cap1/p03.jpg" alt="O pano foi puxado: o morto de terno marrom, Íris desenhando o rosto dele" loading="lazy"><div class="nar n-tr">A boca estava costurada com fio de ouro.</div><div class="nar n-bl">Íris desenhou o rosto. Era assim que ela via.</div></section></div>
+    <div class="prow" style="flex:50"><section class="panel" data-pk="2-1" style="flex:1"><img src="../../assets/img/coro-cap1/p04.jpg" alt="Íris diante do vitral rachado; no reflexo, uma mulher de vestido branco" loading="lazy"><div class="who" style="top:4%;left:4%;max-width:52%"><b>DESCONHECIDA</b><i>aparece só em reflexos</i></div><div class="nar n-br">No vitral, alguém olhava de volta.</div></section></div>
+  </article>
+  <article class="page" data-idx="3">
+    <div class="pageno">3</div>
+    <div class="prow" style="flex:50"><section class="panel" data-pk="3-0" style="flex:1"><img src="../../assets/img/coro-cap1/p05.jpg" alt="A mulher de branco inclinada sobre o corpo, de mãos juntas" loading="lazy"><div class="nar n-tr">Ela não veio buscar o morto.</div><div class="nar n-bl">Veio rezar por ele.</div></section></div>
+    <div class="prow" style="flex:50"><section class="panel" data-pk="3-1" style="flex:1"><img src="../../assets/img/coro-cap1/p06.jpg" alt="Corredor comprido e escuro; no fundo, uma figura alta de casaco preto já esperando" loading="lazy"><div class="who" style="top:4%;left:4%;max-width:52%"><b>DESCONHECIDO</b><i>já estava esperando</i></div><div class="nar n-br">No fim do corredor, ele já estava esperando.</div><div class="nar n-bl">Ele nunca corre. Ele chega antes.</div></section></div>
+  </article>
+  <article class="page" data-idx="4">
+    <div class="pageno">4</div>
+    <div class="prow" style="flex:50"><section class="panel" data-pk="4-0" style="flex:1"><img src="../../assets/img/coro-cap1/p07.jpg" alt="Íris em casa, desenhando no sofá à luz do abajur" loading="lazy"><div class="nar n-tr">Em casa, Íris desenhou de memória.</div><div class="nar n-bl">O rosto saiu igual. Igual demais.</div></section></div>
+    <div class="prow" style="flex:50"><section class="panel" data-pk="4-1" style="flex:1"><img src="../../assets/img/coro-cap1/p08.jpg" alt="Quarto alagado de madrugada, pegadas molhadas até a cama" loading="lazy"><div class="nar n-tr">De madrugada, o quarto estava alagado.</div><div class="nar n-bl">Pegadas molhadas iam até a cama. E não voltavam.</div></section></div>
+  </article>
+  <article class="page" data-idx="5">
+    <div class="pageno">5</div>
+    <div class="prow" style="flex:50"><section class="panel" data-pk="5-0" style="flex:1"><img src="../../assets/img/coro-cap1/p09.jpg" alt="Vídeo antigo: Lia filmando o corredor do instituto" loading="lazy"><div class="who" style="top:4%;left:4%;max-width:52%"><b>LIA VALENTE</b><i>irmã da Íris, desaparecida</i></div><div class="nar n-br">O último vídeo da Lia era no instituto.</div><div class="bal b-bl tail-tr"><span>Se eu sumir, foi aqui que eu estava.</span></div></section></div>
+    <div class="prow" style="flex:50"><section class="panel" data-pk="5-1" style="flex:1"><img src="../../assets/img/coro-cap1/p10.jpg" alt="Padre Bento abre um livro de registros antigo sobre a mesa" loading="lazy"><div class="who" style="top:4%;left:4%;max-width:52%"><b>PADRE BENTO</b><i>guarda os registros da paróquia</i></div><div class="nar n-br">Padre Bento abriu o registro de 1921.</div><div class="nar n-bl">Sete nomes. Sete cruzes.</div></section></div>
+  </article>
+  <article class="page" data-idx="6">
+    <div class="pageno">6</div>
+    <div class="prow" style="flex:50"><section class="panel" data-pk="6-0" style="flex:1"><img src="../../assets/img/coro-cap1/p11.jpg" alt="Close da cicatriz fina no pulso de Tomás" loading="lazy"><div class="nar n-tr">No pulso do Tomás, uma cicatriz fina.</div><div class="nar n-bl">Íris já tinha visto aquela marca.</div></section></div>
+    <div class="prow" style="flex:50"><section class="panel" data-pk="6-1" style="flex:1"><img src="../../assets/img/coro-cap1/p12.jpg" alt="Desenho do rosto de Íris com olhos estranhos e boca costurada" loading="lazy"><div class="nar n-tr">O desenho amanheceu pronto.</div><div class="nar n-bl">Mas os olhos não eram da Íris.</div></section></div>
+  </article>
+  <article class="page" data-idx="7">
+    <div class="pageno">7</div>
+    <div class="prow" style="flex:50"><section class="panel" data-pk="7-0" style="flex:1"><img src="../../assets/img/coro-cap1/p13.jpg" alt="A torre do sino saindo da água da represa seca" loading="lazy"><div class="nar n-tr">A seca baixou a represa.</div><div class="nar n-bl">E a torre da cidade antiga voltou a aparecer.</div></section></div>
+    <div class="prow" style="flex:50"><section class="panel" data-pk="7-1" style="flex:1"><img src="../../assets/img/coro-cap1/p14.jpg" alt="O sino rachado de perto, no escuro da torre" loading="lazy"><div class="nar n-tr">Naquela noite, o sino tocou sozinho.</div><div class="nar n-bl">O ciclo recomeçou.</div></section></div>
+  </article>
+  <div class="endmark">— Fim do Ato 1 —</div>
+</main>
+<div class="chapnav" aria-label="Navegação de capítulos">
+<a href="index.html"><span class="label">← Página da obra</span><span class="title">Início · Coro de Cinzas</span></a>
+<a class="soon" href="index.html#capitulos"><span class="label">Próximo capítulo →</span><span class="title">Ato 2 — em produção</span><span class="hint">Em breve</span></a>
+</div>
+<nav class="footnav">
+  <button class="ctl" id="btnFootTop" type="button" title="Ir ao topo">↑ Topo</button>
+  <button class="ctl" id="btnPrev" type="button">← Anterior</button>
+  <button class="ctl" id="btnNext" type="button">Próxima →</button>
+  <button class="ctl" id="btnFootBottom" type="button" title="Ir ao fim">↓ Fim</button>
+</nav>
+<script id="nb-reader">
+(() => {
+  const WORK = 'coro-de-cinzas', CAP = 1, KEY = 'nikitabooks:reader';
+  const pages = [...document.querySelectorAll('.page')];
+  const total = pages.length;
+  if (!total) return;
+  const $ = (id) => document.getElementById(id);
+  const counter = $('counter'), btnPrev = $('btnPrev'), btnNext = $('btnNext');
+  const btnDir = $('btnDir'), btnBal = $('btnBal'), btnMode = $('btnMode');
+  const bookEl = $('book') || document.body;
+  const barEl = document.querySelector('header.readerbar');
+  const rows = [...document.querySelectorAll('.prow')];
+  const reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+  function load() {
+    try { const o = JSON.parse(localStorage.getItem(KEY) || '{}'); return (o && typeof o === 'object') ? o : {}; } catch (e) { return {}; }
+  }
+  const saved = load();
+  const pref = (saved.pref && typeof saved.pref === 'object') ? saved.pref : {};
+  let rtl = pref.rtl !== false;
+  let roll = !!pref.roll;
+  let bal = pref.bal !== false;
+  let idx = 0;
+
+  /* posicao inicial: #p=N (1-based) tem prioridade no modo pagina a pagina; senao, o progresso salvo */
+  (() => {
+    const m = roll ? null : /(?:^|[#&])p=(\d+)/.exec(location.hash || '');
+    if (m) { idx = Math.max(0, Math.min(total - 1, parseInt(m[1], 10) - 1)); return; }
+    const p = saved.p && saved.p[WORK + ':' + CAP];
+    if (p && p.total === total && typeof p.idx === 'number') idx = Math.max(0, Math.min(total - 1, p.idx | 0));
+  })();
+
+  let saveT = null;
+  function save() {
+    clearTimeout(saveT); saveT = null;
+    try {
+      const cur = load();
+      cur.v = 1;
+      cur.pref = { rtl: rtl, roll: roll, bal: bal };
+      cur.p = cur.p || {};
+      cur.p[WORK + ':' + CAP] = { idx: idx, total: total, ts: Date.now() };
+      cur.last = WORK + ':' + CAP;
+      localStorage.setItem(KEY, JSON.stringify(cur));
+    } catch (e) {}
+  }
+  function saveSoon() { if (!saveT) saveT = setTimeout(save, 300); }
+
+  function setHash() {
+    try {
+      if (roll) { if (location.hash) history.replaceState(null, '', location.pathname + location.search); return; }
+      history.replaceState(null, '', '#p=' + (idx + 1));
+    } catch (e) {}
+  }
+
+  function syncUI() {
+    pages.forEach((p, i) => p.classList.toggle('active', roll || i === idx));
+    counter.textContent = roll ? ('Rolando · ' + total + ' páginas') : (idx === 0 ? 'Capa / ' + total : 'Página ' + idx + ' / ' + (total - 1));
+    btnPrev.disabled = !roll && idx === 0;
+    btnNext.disabled = !roll && idx === total - 1;
+    document.body.classList.toggle('roll', roll);
+    document.body.classList.toggle('hide-bal', !bal);
+    rows.forEach((r) => { r.style.direction = rtl ? 'rtl' : 'ltr'; });
+    btnDir.textContent = 'Sentido: ' + (rtl ? 'direita → esquerda' : 'esquerda → direita');
+    btnDir.classList.toggle('on', rtl);
+    btnDir.title = 'Sentido de leitura (tecla D)';
+    btnBal.textContent = 'Balões: ' + (bal ? 'ligados' : 'desligados');
+    btnBal.classList.toggle('on', bal);
+    btnBal.title = 'Mostrar ou ocultar balões e narração (tecla B)';
+    btnMode.textContent = 'Modo: ' + (roll ? 'rolar tudo' : 'página a página');
+    btnMode.classList.toggle('on', roll);
+    btnMode.title = 'Modo de leitura (tecla M)';
+  }
+
+  function pageTop(i) {
+    const el = pages[i];
+    const off = (barEl ? barEl.getBoundingClientRect().height : 0) + 10;
+    return Math.max(0, el.getBoundingClientRect().top + window.scrollY - off);
+  }
+  function scrollToPage(i, instant) {
+    window.scrollTo({ top: pageTop(i), behavior: (instant || reduce) ? 'auto' : 'smooth' });
+  }
+  function go(d) {
+    const n = Math.max(0, Math.min(total - 1, idx + d));
+    if (n === idx) return;
+    idx = n;
+    syncUI();
+    if (roll) { scrollToPage(idx, false); saveSoon(); }
+    else { setHash(); save(); window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }); }
+  }
+  function jump(i, opts) {
+    idx = Math.max(0, Math.min(total - 1, i | 0));
+    syncUI();
+    if (roll) { scrollToPage(idx, opts && opts.instant); }
+    else {
+      setHash();
+      if (!(opts && opts.instant)) window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+    }
+    save();
+  }
+
+  btnNext.addEventListener('click', () => go(1));
+  btnPrev.addEventListener('click', () => go(-1));
+  const goTop = () => window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+  const goBottom = () => window.scrollTo({ top: document.documentElement.scrollHeight, behavior: reduce ? 'auto' : 'smooth' });
+  [['btnTop', goTop], ['btnBottom', goBottom], ['btnFootTop', goTop], ['btnFootBottom', goBottom]].forEach(([id, fn]) => {
+    const el = $(id); if (el) el.addEventListener('click', fn);
+  });
+  btnDir.addEventListener('click', () => { rtl = !rtl; syncUI(); save(); });
+  btnBal.addEventListener('click', () => { bal = !bal; syncUI(); save(); });
+  btnMode.addEventListener('click', () => {
+    roll = !roll;
+    syncUI(); save();
+    setHash();
+    if (roll) { scrollToPage(idx, true); }
+    else { window.scrollTo({ top: 0, behavior: 'auto' }); }
+  });
+
+  window.addEventListener('keydown', (e) => {
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    const t = e.target;
+    const tag = (t && t.tagName ? t.tagName : '').toLowerCase();
+    if (tag === 'input' || tag === 'textarea' || tag === 'select' || (t && t.isContentEditable)) return;
+    const k = e.key;
+    if (k === 'ArrowLeft') { e.preventDefault(); go(rtl ? 1 : -1); }
+    else if (k === 'ArrowRight') { e.preventDefault(); go(rtl ? -1 : 1); }
+    else if (k === ' ' || k === 'Spacebar') {
+      if (tag === 'button' || tag === 'a') return;
+      if (!roll) { e.preventDefault(); go(e.shiftKey ? -1 : 1); }
+    }
+    else if (k === 'Home') { e.preventDefault(); jump(0, { instant: false }); }
+    else if (k === 'End') { e.preventDefault(); jump(total - 1, { instant: false }); }
+    else if (k === 'm' || k === 'M') { btnMode.click(); }
+    else if (k === 'b' || k === 'B') { btnBal.click(); }
+    else if (k === 'd' || k === 'D') { btnDir.click(); }
+  });
+
+  /* rolagem: acompanha a pagina visivel para salvar o progresso e manter os botoes coerentes */
+  let ticking = false;
+  window.addEventListener('scroll', () => {
+    if (!roll || ticking) return;
+    ticking = true;
+    requestAnimationFrame(() => {
+      ticking = false;
+      const vh = window.innerHeight, mid = vh * 0.42;
+      let best = idx, bestD = Infinity;
+      for (let i = 0; i < total; i++) {
+        const r = pages[i].getBoundingClientRect();
+        if (r.bottom < 0 || r.top > vh) continue;
+        const d = Math.abs((r.top + r.bottom) / 2 - mid);
+        if (d < bestD) { bestD = d; best = i; }
+      }
+      if (best !== idx) { idx = best; saveSoon(); }
+    });
+  }, { passive: true });
+
+  window.addEventListener('hashchange', () => {
+    if (roll) return;
+    const m = /(?:^|[#&])p=(\d+)/.exec(location.hash || '');
+    if (m) jump(parseInt(m[1], 10) - 1, { instant: true });
+  });
+
+  /* gesto de deslizar no celular (modo pagina a pagina) */
+  let tx = null, ty = null;
+  bookEl.addEventListener('touchstart', (e) => { tx = e.changedTouches[0].clientX; ty = e.changedTouches[0].clientY; }, { passive: true });
+  bookEl.addEventListener('touchend', (e) => {
+    if (roll || tx === null) return;
+    const dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.4) { go(dx < 0 ? (rtl ? 1 : -1) : (rtl ? -1 : 1)); }
+    tx = null;
+  }, { passive: true });
+
+  window.addEventListener('pagehide', save);
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') save(); });
+
+  syncUI();
+  if (roll) requestAnimationFrame(() => scrollToPage(idx, true));
+  else window.scrollTo(0, 0);
+  setHash();
+  save();
+
+  window.__nbReader = {
+    get idx() { return idx; }, get rtl() { return rtl; }, get roll() { return roll; }, get bal() { return bal; },
+    total: total, go: go, jump: jump, KEY: KEY, work: WORK, cap: CAP
+  };
+})();
+</script>
+
+<script>
+(()=>{const bar=document.querySelector('#readprogress span'); if(!bar) return; function upd(){const h=document.documentElement; const max=h.scrollHeight-h.clientHeight; const p=max>0?(h.scrollTop/max)*100:0; bar.style.width=p+'%';} window.addEventListener('scroll',upd,{passive:true}); window.addEventListener('resize',upd); upd();})();
+</script>
+<script id="bal-tail-engine">
+(()=>{
+  const MOB = window.matchMedia('(max-width:640px)');
+  function update(){
+    const mobile = MOB.matches;
+    document.querySelectorAll('.bal[data-tail="mouth"]').forEach((el)=>{
+      const panel = el.closest('.panel'); if(!panel) return;
+      const raw = mobile ? el.dataset.mouthM : el.dataset.mouthD;
+      if(!raw) return;
+      const m = raw.split(',').map(Number); if(m.length<2 || !isFinite(m[0]) || !isFinite(m[1])) return;
+      const W = panel.clientWidth, H = panel.clientHeight; if(!W || !H) return;
+      const bR = el.getBoundingClientRect(); if(bR.width < 4 || bR.height < 4) return;
+      const pR = panel.getBoundingClientRect();
+      const ox = pR.left + panel.clientLeft, oy = pR.top + panel.clientTop;
+      const tx = ox + m[0]*W, ty = oy + m[1]*H;
+      const cx = bR.left + bR.width/2, cy = bR.top + bR.height/2;
+      let dx = tx - cx, dy = ty - cy; const len = Math.hypot(dx,dy) || 1; dx/=len; dy/=len;
+      const hw = Math.max(4, bR.width/2 - 2), hh = Math.max(4, bR.height/2 - 2);
+      const t = 1 / Math.sqrt((dx*dx)/(hw*hw) + (dy*dy)/(hh*hh));
+      const ax = cx + dx*(t+2), ay = cy + dy*(t+2);
+      const ang = Math.atan2(ty-cy, tx-cx) * 180/Math.PI;
+      el.style.setProperty('--tx', (ax - bR.left).toFixed(1) + 'px');
+      el.style.setProperty('--ty', (ay - bR.top).toFixed(1) + 'px');
+      el.style.setProperty('--ta', (ang - 45).toFixed(1) + 'deg');
+      el.dataset.tailGap = (Math.max(0, Math.hypot(tx-ax, ty-ay) / Math.hypot(W,H))).toFixed(3);
+      el.dataset.tailAngle = ang.toFixed(1);
+    });
+  }
+  const run = () => { try{ update(); }catch(e){} };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+  window.addEventListener('load', run);
+  window.addEventListener('resize', run);
+  window.addEventListener('beforeprint', run);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(run).catch(run);
+  if (window.ResizeObserver) { try { const ro = new ResizeObserver(run); document.querySelectorAll('.page').forEach(p=>ro.observe(p)); } catch(e){} }
+  if (MOB.addEventListener) MOB.addEventListener('change', run); else if (MOB.addListener) MOB.addListener(run);
+  try { const mo = new MutationObserver(run); document.querySelectorAll('.page').forEach(p=>mo.observe(p,{attributes:true,attributeFilter:['class']})); } catch(e){}
+  document.addEventListener('click', ()=>setTimeout(run,60), true);
+  setTimeout(run, 350); setTimeout(run, 1200);
+  window.__nbTailUpdate = run;
+})();
+</script>
+</body>
+</html>
