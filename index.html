@@ -3,81 +3,139 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NikitaBooks — Histórias em quadrinhos grátis para ler online</title>
-<meta name="description" content="NikitaBooks: histórias autorais em quadrinhos, de graça, direto no navegador. Leia A Criança do Rei — Capítulo 1: O Gesto.">
-<meta property="og:title" content="NikitaBooks — A Criança do Rei">
-<meta property="og:description" content="Mangá de fantasia em preto e branco. Capítulo 1 disponível para ler online, de graça.">
+<title>NikitaBooks — Histórias em quadrinhos e mangás para ler online, de graça</title>
+<meta name="description" content="NikitaBooks: mangás e quadrinhos autorais para ler de graça no navegador. Véu de Veludo (Atos 1, 2, 3, 4, 5, 6, 7, 8, 9 e 10 no ar) e A Criança do Rei. Leitura página a página ou rolando, com preferências e progresso salvos.">
+<meta property="og:title" content="NikitaBooks — Histórias que ficam com você">
+<meta property="og:description" content="Véu de Veludo: mangá colorido com Atos 1, 2, 3, 4, 5, 6, 7, 8, 9 e 10 no ar. E A Criança do Rei. Leia de graça, no computador ou no celular.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="assets/img/covers/a-crianca-do-rei.jpg">
+<meta property="og:image" content="assets/img/covers/veu-de-veludo.jpg">
 <link rel="icon" href="assets/favicon.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 <header class="top">
   <div class="wrap">
     <a class="logo" href="index.html"><span class="mark">N</span><span>NikitaBooks<small>histórias em quadrinhos</small></span></a>
-    <nav class="main">
+    <nav class="main" aria-label="Navegação principal">
       <a href="index.html">Início</a>
       <a href="#obras">Obras</a>
       <a href="#como-ler">Como ler</a>
+      <a class="nav-cta" id="navContinue" href="obras/veu-de-veludo/index.html">Ler agora</a>
     </nav>
   </div>
 </header>
 
-<main class="wrap">
-  <section class="hero">
-    <div class="kick">Biblioteca de histórias autorais</div>
-    <h1>Histórias para ler na tela, de graça.</h1>
-    <p class="lead">Quadrinhos feitos capítulo a capítulo, com personagens consistentes do primeiro ao último quadro. Abra, deslize e leia na hora — no celular ou no computador.</p>
-    <a class="btn primary" href="obras/a-crianca-do-rei/capitulo-1.html">▶ Começar a ler — A Criança do Rei</a>
-  </section>
-
-  <section class="featured" aria-label="Destaque">
-    <img class="cover" src="assets/img/covers/a-crianca-do-rei.jpg" alt="Irina e Andrei, protagonistas de A Criança do Rei">
-    <div>
-      <div class="tagrow"><span class="tag">Mangá</span><span class="tag">Fantasia sombria</span><span class="tag">Preto &amp; branco</span></div>
-      <h2>A Criança do Rei</h2>
-      <p>Uma princesa criada para o trono encontra um mensageiro que carrega o mesmo gesto que ela — e um segredo de dezoito anos que o rei enterrou. Quando a verdade vem à tona, o reino precisa decidir: esconder de novo, ou enfrentar o próprio sangue?</p>
-      <p class="meta"><b>Capítulo 1 disponível</b> · 10 páginas · leitura direita → esquerda (pode trocar no leitor)</p>
-      <div class="cta-row">
-        <a class="btn primary" href="obras/a-crianca-do-rei/capitulo-1.html">Ler o Capítulo 1 — O Gesto</a>
-        <a class="btn ghost" href="obras/a-crianca-do-rei/index.html">Ver a ficha da obra</a>
+<main>
+  <section class="hero-home">
+    <div class="wrap hero-grid">
+      <div class="hero-copy reveal">
+        <div class="kick">Biblioteca de histórias autorais</div>
+        <h1>Histórias que <em>grudam</em> na sua cabeça.</h1>
+        <p class="lead">Mangás e quadrinhos autorais, capítulo a capítulo, com personagens consistentes do primeiro ao último quadro. Abra no celular ou no computador e leia de graça, do jeito que você preferir.</p>
+        <div class="cta-row">
+          <a class="btn primary" id="heroCta" href="obras/veu-de-veludo/index.html">▶ Ler Véu de Veludo</a>
+          <a class="btn ghost" href="#obras">Explorar a estante</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>03</b><span>obras originais</span></div>
+          <div><b>12</b><span>capítulos no ar</span></div>
+          <div><b>177</b><span>páginas ilustradas</span></div>
+          <div><b>100%</b><span>grátis, sem cadastro</span></div>
+        </div>
+      </div>
+      <div class="hero-art reveal d1" aria-hidden="true">
+        <div class="hero-badge"><span class="pulse-dot"></span>Ato 10 no ar</div>
+        <a class="cover-card side" href="obras/a-crianca-do-rei/index.html" tabindex="-1"><img src="assets/img/covers/a-crianca-do-rei.jpg" alt=""></a>
+        <a class="cover-card main" href="obras/veu-de-veludo/index.html" tabindex="-1"><img src="assets/img/covers/veu-de-veludo.jpg" alt=""></a>
+        <a class="hero-arrow" href="obras/veu-de-veludo/index.html" aria-label="Abrir Véu de Veludo">▶</a>
       </div>
     </div>
   </section>
 
-  <section class="block" id="obras">
-    <h3>Obras</h3>
-    <p class="sub">O que já está no ar — e o que vem por aí.</p>
-    <div class="grid">
-      <a class="card" href="obras/a-crianca-do-rei/index.html">
-        <img src="assets/img/covers/a-crianca-do-rei.jpg" alt="Capa de A Criança do Rei">
-        <div class="body">
-          <h4>A Criança do Rei</h4>
-          <p>Uma princesa, um mensageiro e uma carta guardada por 18 anos.</p>
-          <div class="stat">Mangá · Cap. 1 no ar</div>
-        </div>
-      </a>
-      <a class="card" href="obras/veu-de-veludo/index.html">
-        <img src="assets/img/covers/veu-de-veludo.jpg" alt="Capa de Véu de Veludo">
-        <div class="body">
-          <h4>Véu de Veludo</h4>
-          <p>Um quadro que nunca existiu, uma galeria em São Paulo e um brinde fatal.</p>
-          <div class="stat">Mangá colorido · Atos 1 e 2 no ar</div>
-        </div>
-      </a>
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track" id="tickerTrack">
+      <span>MANGÁ COLORIDO <i>◆</i> FANTASIA SOMBRIA <i>◆</i> TERROR GÓTICO <i>◆</i> SUSPENSE <i>◆</i> TRUE CRIME <i>◆</i> ROMANCE <i>◆</i></span>
     </div>
-  </section>
+  </div>
 
-  <section class="block" id="como-ler">
-    <h3>Como ler</h3>
-    <p class="sub">Sem cadastro, sem aplicativo. Direto no navegador.</p>
-    <div class="steps">
-      <div class="step"><div class="n">1</div><h4>Escolha a obra</h4><p>Toque em <b>A Criança do Rei</b> na estante ou no destaque da página.</p></div>
-      <div class="step"><div class="n">2</div><h4>Abra o capítulo</h4><p>Em <b>Ler o Capítulo 1</b>, a página abre já na primeira tela do mangá.</p></div>
-      <div class="step"><div class="n">3</div><h4>Deslize e leia</h4><p>Leitura japonesa: <b>direita → esquerda</b>. No celular, deslize o dedo; no PC, use as setas do teclado. Dá pra trocar o sentido no botão “Sentido”.</p></div>
-    </div>
-  </section>
+  <div class="wrap">
+    <section class="block" id="obras">
+      <div class="sec-head reveal">
+        <div>
+          <h3>Na estante</h3>
+          <p class="sub">Três histórias completamente diferentes, o mesmo cuidado com cada página.</p>
+        </div>
+        <a class="btn ghost" href="obras/veu-de-veludo/index.html" style="padding:11px 18px;font-size:13px">Ver todos os capítulos →</a>
+      </div>
+
+      <div class="shelf">
+        <a class="spotlight reveal" href="obras/veu-de-veludo/index.html">
+          <img class="cover" src="assets/img/covers/veu-de-veludo.jpg" alt="Capa de Véu de Veludo: o quadro da mulher de veludo vermelho de costas, com um livro aberto no colo">
+          <div class="body">
+            <div class="tagrow"><span class="tag red">Destaque</span><span class="tag">Mangá colorido</span><span class="tag blue">Atos 1, 2, 3, 4, 5, 6, 7, 8, 9 e 10</span></div>
+            <h2>Véu de Veludo</h2>
+            <p>São Paulo, nove da noite, chuva fina. A Galeria Lumière reabre com uma exposição póstuma, um quadro avaliado em milhões e um brinde que termina em morte. Três pessoas no salão sabem demais.</p>
+            <div class="meta-row">
+              <span class="chip"><b>158</b> páginas</span>
+              <span class="chip">Romance · Drama</span>
+              <span class="chip">True crime · Suspense</span>
+            </div>
+            <span class="go">Ler agora →</span>
+          </div>
+        </a>
+
+        <a class="spotcard reveal d1" href="obras/a-crianca-do-rei/index.html">
+          <div class="pic"><img src="assets/img/covers/a-crianca-do-rei.jpg" alt="Capa de A Criança do Rei"></div>
+          <div class="body">
+            <div class="tagrow"><span class="tag blue">Mangá P&amp;B</span><span class="tag">Fantasia sombria</span></div>
+            <h4>A Criança do Rei</h4>
+            <p>Uma princesa criada para o trono, um mensageiro com o mesmo gesto — e uma carta guardada por dezoito anos.</p>
+            <div class="stat">Capítulo 1 no ar · 11 páginas</div>
+          </div>
+        </a>
+
+        <a class="spotcard reveal d2" href="obras/coro-de-cinzas/index.html">
+          <div class="pic"><img src="assets/img/covers/coro-de-cinzas.jpg" alt="Capa de Coro de Cinzas"></div>
+          <div class="body">
+            <div class="tagrow"><span class="tag red">Novo</span><span class="tag">Terror gótico</span></div>
+            <h4>Coro de Cinzas</h4>
+            <p>Íris volta à cidade que a represa engoliu, procurando a irmã — e encontra um corpo com a boca costurada em fio de ouro.</p>
+            <div class="stat">Ato 1 no ar · 8 páginas</div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="block" id="como-ler">
+      <div class="sec-head reveal">
+        <div>
+          <h3>Como ler</h3>
+          <p class="sub">Sem aplicativo, sem cadastro. O leitor lembra do seu jeito de ler e de onde você parou.</p>
+        </div>
+      </div>
+      <div class="how">
+        <div class="step reveal">
+          <div class="n">1</div>
+          <h4>Escolha a história</h4>
+          <p>Abra a obra, veja a sinopse e os capítulos disponíveis. Cada ato tem páginas ilustradas em alta definição, com balões e narração sobre a arte.</p>
+        </div>
+        <div class="step reveal d1">
+          <div class="n">2</div>
+          <h4>Ajuste o leitor</h4>
+          <p>No topo da página você escolhe: <b>página a página</b> ou <b>rolar tudo</b>, sentido <b>japonês</b> (direita → esquerda) ou <b>ocidental</b>, e balões <b>ligados</b> ou <b>ocultos</b>. No celular, deslize o dedo para virar.</p>
+        </div>
+        <div class="step reveal d2">
+          <div class="n">3</div>
+          <h4>Continue de onde parou</h4>
+          <p>Suas preferências e o progresso de cada capítulo ficam salvos neste navegador, sem login. Pode fechar a aba: quando voltar, é só continuar.</p>
+        </div>
+      </div>
+      <div class="saved-note reveal d2"><span class="pulse-dot"></span>Preferências e progresso salvos automaticamente no seu navegador.</div>
+    </section>
+  </div>
 </main>
 
 <footer>
@@ -87,5 +145,42 @@
     <span style="margin-left:auto">© 2026 NikitaBooks</span>
   </div>
 </footer>
+
+<script>
+(() => {
+  const KEY = 'nikitabooks:reader';
+  const WORKS = {
+    'veu-de-veludo': { title: 'Véu de Veludo', base: 'obras/veu-de-veludo/capitulo-', names: { 1: 'Ato 1', 2: 'Ato 2', 3: 'Ato 3', 4: 'Ato 4', 5: 'Ato 5', 6: 'Ato 6', 7: 'Ato 7', 8: 'Ato 8', 9: 'Ato 9', 10: 'Ato 10' } },
+    'a-crianca-do-rei': { title: 'A Criança do Rei', base: 'obras/a-crianca-do-rei/capitulo-', names: { 1: 'Capítulo 1' } },
+    'coro-de-cinzas': { title: 'Coro de Cinzas', base: 'obras/coro-de-cinzas/capitulo-', names: { 1: 'Ato 1' } }
+  };
+  // revelar ao rolar
+  const els = [...document.querySelectorAll('.reveal')];
+  if (!('IntersectionObserver' in window)) els.forEach((e) => e.classList.add('visible'));
+  else { const io = new IntersectionObserver((ents) => { ents.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('visible'); io.unobserve(en.target); } }); }, { threshold: .12 }); els.forEach((e) => io.observe(e)); }
+  // ticker continuo (duplica o conteudo)
+  const tk = document.getElementById('tickerTrack');
+  if (tk) tk.innerHTML += tk.innerHTML;
+  // continuar lendo: pega o progresso mais recente salvo
+  try {
+    const saved = JSON.parse(localStorage.getItem(KEY) || '{}');
+    let best = null;
+    for (const obra of Object.keys(WORKS)) {
+      for (const cap of Object.keys(WORKS[obra].names)) {
+        const p = saved.p && saved.p[obra + ':' + cap];
+        if (p && typeof p.ts === 'number' && (!best || p.ts > best.ts)) best = { obra, cap, idx: p.idx || 0, total: p.total || 0, ts: p.ts };
+      }
+    }
+    if (best && best.idx > 0) {
+      const w = WORKS[best.obra];
+      const where = w.names[best.cap] + (best.idx > 0 ? ', pág. ' + (best.idx + 1) : '');
+      const cta = document.getElementById('heroCta');
+      if (cta) { cta.textContent = '▶ Continuar ' + w.title + ' · ' + where; cta.href = w.base + best.cap + '.html'; }
+      const nav = document.getElementById('navContinue');
+      if (nav) { nav.textContent = 'Continuar lendo'; nav.href = w.base + best.cap + '.html'; }
+    }
+  } catch (e) {}
+})();
+</script>
 </body>
 </html>
