@@ -278,7 +278,7 @@ header.readerbar .tools button.ctl{min-height:34px}
 /* ===== Balões: posição individual (desktop) + ponta na boca ===== */
 /* ==== Refino dos balões: ponta mirando a boca + telefone ==== */
 .bal{overflow:visible!important;}
-.bal[data-tail="mouth"]::after{content:''!important;position:absolute!important;left:var(--tx,50%)!important;top:var(--ty,100%)!important;right:auto!important;bottom:auto!important;margin:0!important;width:var(--ts,18px)!important;height:var(--ts,18px)!important;background:#fff!important;border:0!important;border-right:2.5px solid #111!important;border-bottom:2.5px solid #111!important;box-shadow:none!important;transform:translate(-50%,-50%) rotate(var(--ta,45deg))!important;transform-origin:center center!important;display:block!important;}
+.bal[data-tail="mouth"]::after{content:''!important;position:absolute!important;left:var(--tx,50%)!important;top:var(--ty,100%)!important;right:auto!important;bottom:auto!important;margin:0!important;width:var(--ts,30px)!important;height:var(--ts,30px)!important;background:#fff!important;border:0!important;border-right:4px solid #111!important;border-bottom:4px solid #111!important;box-shadow:none!important;transform:translate(-50%,-50%) rotate(var(--ta,45deg))!important;transform-origin:center center!important;display:block!important;}
 .bal.phone{background:#f2f8ff!important;border-color:#143a63!important;box-shadow:2px 3px 0 rgba(10,40,80,.35),0 0 0 2px rgba(210,232,255,.65)!important;}
 .bal.phone::before{content:'\260E';display:block;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;font-size:.85em;line-height:1;margin-bottom:3px;color:#1c5fa8;letter-spacing:0;}
 @media(max-width:640px){.bal[data-tail="mouth"]{--ts:15px!important;}}
@@ -662,3 +662,4 @@ body body @media(max-width:640px){
 </script>
 </body>
 </html>
+<style>.bal{border-width:3.5px!important}.who::after{width:20px!important;height:20px!important;border-right-width:3px!important;border-bottom-width:3px!important}.nar{top:3%!important;bottom:auto!important}.bal{z-index:9!important}</style>
