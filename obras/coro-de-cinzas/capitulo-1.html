@@ -278,10 +278,10 @@ header.readerbar .tools button.ctl{min-height:34px}
 /* ===== Balões: posição individual (desktop) + ponta na boca ===== */
 /* ==== Refino dos balões: ponta mirando a boca + telefone ==== */
 .bal{overflow:visible!important;}
-.bal[data-tail="mouth"]::after{content:''!important;position:absolute!important;left:var(--tx,50%)!important;top:var(--ty,100%)!important;right:auto!important;bottom:auto!important;margin:0!important;width:var(--ts,30px)!important;height:var(--ts,30px)!important;background:#fff!important;border:0!important;border-right:4px solid #111!important;border-bottom:4px solid #111!important;box-shadow:none!important;transform:translate(-50%,-50%) rotate(var(--ta,45deg))!important;transform-origin:center center!important;display:block!important;}
+.bal[]::after{content:''!important;position:absolute!important;left:var(--tx,50%)!important;top:var(--ty,100%)!important;right:auto!important;bottom:auto!important;margin:0!important;width:var(--ts,30px)!important;height:var(--ts,30px)!important;background:#fff!important;border:0!important;border-right:4px solid #111!important;border-bottom:4px solid #111!important;box-shadow:none!important;transform:translate(-50%,-50%) rotate(var(--ta,45deg))!important;transform-origin:center center!important;display:block!important;}
 .bal.phone{background:#f2f8ff!important;border-color:#143a63!important;box-shadow:2px 3px 0 rgba(10,40,80,.35),0 0 0 2px rgba(210,232,255,.65)!important;}
 .bal.phone::before{content:'\260E';display:block;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;font-size:.85em;line-height:1;margin-bottom:3px;color:#1c5fa8;letter-spacing:0;}
-@media(max-width:640px){.bal[data-tail="mouth"]{--ts:15px!important;}}
+@media(max-width:640px){.bal[]{--ts:15px!important;}}
 
 /* ==== Correções de caixas sobre rostos / sobreposições (desktop + mobile) ==== */
 /* cap1 p9 painel2: narração desce para não cobrir o rosto de Helena */
@@ -342,15 +342,15 @@ body body @media(max-width:640px){
   </article>
   <article class="page" data-idx="2">
     <div class="pageno">2</div>
-    <div class="prow" style="flex:100"><section class="panel" data-pk="2-0" style="flex:1"><img src="../../assets/img/coro-cap1/p02.jpg" alt="Íris entra na casa antiga da família" loading="lazy"><div class="nar n-tr">A casa estava do mesmo jeito. Isso era o pior.</div><div class="bal" data-tail="mouth" data-mouth-d="0.55,0.45" data-mouth-m="0.55,0.45" style="bottom:6%;left:4%"><span>Lia? Sou eu.</span></div></section></div>
+    <div class="prow" style="flex:100"><section class="panel" data-pk="2-0" style="flex:1"><img src="../../assets/img/coro-cap1/p02.jpg" alt="Íris entra na casa antiga da família" loading="lazy"><div class="nar n-tr">A casa estava do mesmo jeito. Isso era o pior.</div><div class="bal"  data-mouth-d="0.55,0.45" data-mouth-m="0.55,0.45" style="bottom:6%;left:4%"><span>Lia? Sou eu.</span></div></section></div>
   </article>
   <article class="page" data-idx="3">
     <div class="pageno">3</div>
-    <div class="prow" style="flex:100"><section class="panel" data-pk="3-0" style="flex:1"><img src="../../assets/img/coro-cap1/p03.jpg" alt="Tomás encontra Íris na rua e oferece café" loading="lazy"><div class="who" style="top:4%;right:4%;max-width:52%"><b>TOMÁS BRAGA</b><i>socorrista — atende a cidade inteira</i></div><div class="nar n-bl">Tomás ainda morava ali. Ainda esperava.</div><div class="bal" data-tail="mouth" data-mouth-d="0.62,0.42" data-mouth-m="0.62,0.42" style="bottom:6%;right:4%"><span>Café primeiro. Depois a gente procura.</span></div></section></div>
+    <div class="prow" style="flex:100"><section class="panel" data-pk="3-0" style="flex:1"><img src="../../assets/img/coro-cap1/p03.jpg" alt="Tomás encontra Íris na rua e oferece café" loading="lazy"><div class="who" style="top:4%;right:4%;max-width:52%"><b>TOMÁS BRAGA</b><i>socorrista — atende a cidade inteira</i></div><div class="nar n-bl">Tomás ainda morava ali. Ainda esperava.</div><div class="bal"  data-mouth-d="0.62,0.42" data-mouth-m="0.62,0.42" style="bottom:6%;right:4%"><span>Café primeiro. Depois a gente procura.</span></div></section></div>
   </article>
   <article class="page" data-idx="4">
     <div class="pageno">4</div>
-    <div class="prow" style="flex:100"><section class="panel" data-pk="4-0" style="flex:1"><img src="../../assets/img/coro-cap1/p04.jpg" alt="Íris e Tomás caminham para o instituto abandonado ao entardecer" loading="lazy"><div class="nar n-tr">O último lugar onde a Lia esteve: o Instituto Santa Úrsula.</div><div class="bal" data-tail="mouth" data-mouth-d="0.60,0.48" data-mouth-m="0.60,0.48" style="bottom:6%;left:4%"><span>Você não precisa entrar sozinha.</span></div></section></div>
+    <div class="prow" style="flex:100"><section class="panel" data-pk="4-0" style="flex:1"><img src="../../assets/img/coro-cap1/p04.jpg" alt="Íris e Tomás caminham para o instituto abandonado ao entardecer" loading="lazy"><div class="nar n-tr">O último lugar onde a Lia esteve: o Instituto Santa Úrsula.</div><div class="bal"  data-mouth-d="0.60,0.48" data-mouth-m="0.60,0.48" style="bottom:6%;left:4%"><span>Você não precisa entrar sozinha.</span></div></section></div>
   </article>
   <article class="page" data-idx="5">
     <div class="pageno">5</div>
@@ -358,7 +358,7 @@ body body @media(max-width:640px){
   </article>
   <article class="page" data-idx="6">
     <div class="pageno">6</div>
-    <div class="prow" style="flex:100"><section class="panel" data-pk="6-0" style="flex:1"><img src="../../assets/img/coro-cap1/p06.jpg" alt="Corpo coberto por pano no corredor central da capela" loading="lazy"><div class="nar n-tr">Um corpo esperava debaixo do pano.</div><div class="bal" data-tail="mouth" data-mouth-d="0.68,0.40" data-mouth-m="0.68,0.40" style="bottom:6%;left:4%"><span>Não toca ainda, Íris.</span></div></section></div>
+    <div class="prow" style="flex:100"><section class="panel" data-pk="6-0" style="flex:1"><img src="../../assets/img/coro-cap1/p06.jpg" alt="Corpo coberto por pano no corredor central da capela" loading="lazy"><div class="nar n-tr">Um corpo esperava debaixo do pano.</div><div class="bal"  data-mouth-d="0.68,0.40" data-mouth-m="0.68,0.40" style="bottom:6%;left:4%"><span>Não toca ainda, Íris.</span></div></section></div>
   </article>
   <article class="page" data-idx="7">
     <div class="pageno">7</div>
@@ -390,11 +390,11 @@ body body @media(max-width:640px){
   </article>
   <article class="page" data-idx="14">
     <div class="pageno">14</div>
-    <div class="prow" style="flex:100"><section class="panel" data-pk="14-0" style="flex:1"><img src="../../assets/img/coro-cap1/p14.jpg" alt="Vídeo da Lia no instituto, reflexo atrás dela" loading="lazy"><div class="who" style="top:4%;left:4%;max-width:52%"><b>LIA VALENTE</b><i>irmã da Íris, desaparecida — grava vídeos</i></div><div class="nar n-br">O último vídeo da Lia era no instituto.</div><div class="bal" data-tail="mouth" data-mouth-d="0.50,0.42" data-mouth-m="0.50,0.42" style="bottom:6%;left:4%"><span>Se eu sumir, foi aqui que eu estava.</span></div></section></div>
+    <div class="prow" style="flex:100"><section class="panel" data-pk="14-0" style="flex:1"><img src="../../assets/img/coro-cap1/p14.jpg" alt="Vídeo da Lia no instituto, reflexo atrás dela" loading="lazy"><div class="who" style="top:4%;left:4%;max-width:52%"><b>LIA VALENTE</b><i>irmã da Íris, desaparecida — grava vídeos</i></div><div class="nar n-br">O último vídeo da Lia era no instituto.</div><div class="bal"  data-mouth-d="0.50,0.42" data-mouth-m="0.50,0.42" style="bottom:6%;left:4%"><span>Se eu sumir, foi aqui que eu estava.</span></div></section></div>
   </article>
   <article class="page" data-idx="15">
     <div class="pageno">15</div>
-    <div class="prow" style="flex:100"><section class="panel" data-pk="15-0" style="flex:1"><img src="../../assets/img/coro-cap1/p15.jpg" alt="Padre Bento abre o registro antigo na sala paroquial" loading="lazy"><div class="who" style="top:4%;left:4%;max-width:52%"><b>PADRE BENTO</b><i>guarda os registros da paróquia</i></div><div class="nar">Padre Bento abriu o registro de 1921. Sete nomes. Sete cruzes.</div><div class="bal" data-tail="mouth" data-mouth-d="0.45,0.45" data-mouth-m="0.45,0.45" style="bottom:16%;right:4%"><span>Não devia ter voltado, menina.</span></div></section></div>
+    <div class="prow" style="flex:100"><section class="panel" data-pk="15-0" style="flex:1"><img src="../../assets/img/coro-cap1/p15.jpg" alt="Padre Bento abre o registro antigo na sala paroquial" loading="lazy"><div class="who" style="top:4%;left:4%;max-width:52%"><b>PADRE BENTO</b><i>guarda os registros da paróquia</i></div><div class="nar">Padre Bento abriu o registro de 1921. Sete nomes. Sete cruzes.</div><div class="bal"  data-mouth-d="0.45,0.45" data-mouth-m="0.45,0.45" style="bottom:16%;right:4%"><span>Não devia ter voltado, menina.</span></div></section></div>
   </article>
   <article class="page" data-idx="16">
     <div class="pageno">16</div>
@@ -414,7 +414,7 @@ body body @media(max-width:640px){
   </article>
   <article class="page" data-idx="20">
     <div class="pageno">20</div>
-    <div class="prow" style="flex:100"><section class="panel" data-pk="20-0" style="flex:1"><img src="../../assets/img/coro-cap1/p20.jpg" alt="Íris e Tomás na margem da represa ouvindo o sino" loading="lazy"><div class="nar n-tr">O ciclo recomeçou.</div><div class="bal" data-tail="mouth" data-mouth-d="0.42,0.48" data-mouth-m="0.42,0.48" style="bottom:6%;left:4%"><span>Você ouviu isso?</span></div></section></div>
+    <div class="prow" style="flex:100"><section class="panel" data-pk="20-0" style="flex:1"><img src="../../assets/img/coro-cap1/p20.jpg" alt="Íris e Tomás na margem da represa ouvindo o sino" loading="lazy"><div class="nar n-tr">O ciclo recomeçou.</div><div class="bal"  data-mouth-d="0.42,0.48" data-mouth-m="0.42,0.48" style="bottom:6%;left:4%"><span>Você ouviu isso?</span></div></section></div>
   </article>
   <div class="endmark">— Fim do Ato 1 —</div>
 </main>
@@ -623,7 +623,7 @@ body body @media(max-width:640px){
   const MOB = window.matchMedia('(max-width:640px)');
   function update(){
     const mobile = MOB.matches;
-    document.querySelectorAll('.bal[data-tail="mouth"]').forEach((el)=>{
+    document.querySelectorAll('.bal[]').forEach((el)=>{
       const panel = el.closest('.panel'); if(!panel) return;
       const raw = mobile ? el.dataset.mouthM : el.dataset.mouthD;
       if(!raw) return;
@@ -662,4 +662,4 @@ body body @media(max-width:640px){
 </script>
 </body>
 </html>
-<style>.bal{border-width:3.5px!important}.who::after{width:20px!important;height:20px!important;border-right-width:3px!important;border-bottom-width:3px!important}.nar{bottom:3%!important;top:auto!important;left:3%!important;right:auto!important;max-width:56%!important}.who{top:3%!important}.bal{bottom:22%!important}.bal{z-index:9!important}</style><style>@media(max-width:700px){.who{top:2%!important;left:2%!important;right:auto!important;max-width:60%!important}.nar{bottom:2%!important;left:2%!important;max-width:58%!important;font-size:15px!important}.bal{bottom:34%!important;right:2%!important;left:auto!important;max-width:56%!important;font-size:16px!important}}</style><style>.bal{padding:14px 18px!important}.who{padding:12px 16px 12px 22px!important}</style><style>@media(max-width:700px){.who{max-width:52%!important}.bal{bottom:26%!important;max-width:50%!important}}</style><style>@media(max-width:700px){.who{top:1%!important;left:auto!important;right:1%!important;max-width:46%!important;padding:7px 10px 7px 14px!important}.who b{font-size:11px!important}.who i{font-size:10px!important}.bal{max-width:44%!important;font-size:15px!important;padding:10px 12px!important}.nar{max-width:52%!important;font-size:14px!important}}</style>
+<style>.bal{border-width:3.5px!important}.who::after{width:20px!important;height:20px!important;border-right-width:3px!important;border-bottom-width:3px!important}.nar{bottom:3%!important;top:auto!important;left:3%!important;right:auto!important;max-width:56%!important}.who{top:3%!important}.bal{bottom:22%!important}.bal{z-index:9!important}</style><style>@media(max-width:700px){.who{top:2%!important;left:2%!important;right:auto!important;max-width:60%!important}.nar{bottom:2%!important;left:2%!important;max-width:58%!important;font-size:15px!important}.bal{bottom:34%!important;right:2%!important;left:auto!important;max-width:56%!important;font-size:16px!important}}</style><style>.bal{padding:14px 18px!important}.who{padding:12px 16px 12px 22px!important}</style><style>@media(max-width:700px){.who{max-width:52%!important}.bal{bottom:26%!important;max-width:50%!important}}</style><style>@media(max-width:700px){.who{top:1%!important;left:auto!important;right:1%!important;max-width:46%!important;padding:7px 10px 7px 14px!important}.who b{font-size:11px!important}.who i{font-size:10px!important}.bal{max-width:44%!important;font-size:15px!important;padding:10px 12px!important}.nar{max-width:52%!important;font-size:14px!important}}</style><style>.bal::after{content:""!important;position:absolute!important;left:18px!important;bottom:-14px!important;top:auto!important;width:22px!important;height:22px!important;background:#fff!important;border-right:3.5px solid #111!important;border-bottom:3.5px solid #111!important;transform:rotate(45deg)!important}.who::after{left:18px!important;bottom:-10px!important;width:16px!important;height:16px!important}@media(max-width:700px){.bal{bottom:30%!important;right:2%!important;max-width:42%!important}.who{right:1%!important;max-width:44%!important}.nar{max-width:50%!important}}</style>
